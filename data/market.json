@@ -14,11 +14,11 @@
  {
   "ticker": "TRLV",
   "name": "Trulieve Cannabis",
-  "price": 9.16,
+  "price": 8.96,
   "ye2025_price": null,
-  "msos_weight_pct": 38.91,
+  "msos_weight_pct": 36.91,
   "aum_m": null,
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-27",
   "note": "NYSE",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null
@@ -26,11 +26,11 @@
  {
   "ticker": "CURLF",
   "name": "Curaleaf Holdings",
-  "price": 7.07,
+  "price": 7.29,
   "ye2025_price": null,
-  "msos_weight_pct": 29.18,
+  "msos_weight_pct": 28.93,
   "aum_m": null,
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-27",
   "note": "OTC",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null
@@ -38,11 +38,11 @@
  {
   "ticker": "GTBIF",
   "name": "Green Thumb Industries",
-  "price": 5.83,
+  "price": 6.36,
   "ye2025_price": null,
-  "msos_weight_pct": 19.24,
+  "msos_weight_pct": 20.18,
   "aum_m": null,
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-27",
   "note": "Held via swap",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null
@@ -50,11 +50,11 @@
  {
   "ticker": "VRNO",
   "name": "Verano Holdings",
-  "price": 3.56,
+  "price": 3.97,
   "ye2025_price": null,
-  "msos_weight_pct": 5.18,
+  "msos_weight_pct": 5.55,
   "aum_m": null,
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-27",
   "note": "Held via swap",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null
@@ -62,11 +62,11 @@
  {
   "ticker": "CRLBF",
   "name": "Cresco Labs",
-  "price": 0.39,
+  "price": 0.47,
   "ye2025_price": null,
-  "msos_weight_pct": 3.21,
+  "msos_weight_pct": 3.7,
   "aum_m": null,
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-27",
   "note": "Held via swap",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null
