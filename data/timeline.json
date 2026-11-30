@@ -283,9 +283,9 @@
   "date": "2026-12-23",
   "date_label": "Dec 23, 2026",
   "category": "Deal",
-  "item": "Aurora special meeting (virtual) to vote on the Organigram arrangement; record date Nov 18",
+  "item": "Aurora and Organigram special meetings (virtual) to vote on the Organigram arrangement; joint circular filed Nov 25, proxy deadline Dec 21, close expected Jan 2027",
   "upcoming": true,
-  "url": "https://themarijuanaherald.com/2026/11/aurora-cannabis-sets-december-23-shareholder-vote-on-c561-million-organigram-acquisition-new-sec-filing-confirms/"
+  "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/16579223/organigram-aurora-file-joint-management-information-circular-in-support-of-arrangement-agreement-to-establish-a-global-cannabis-leader"
  },
  {
   "id": "t34",
@@ -310,9 +310,9 @@
   "date": "2026-11-29",
   "date_label": "Nov 29, 2026",
   "category": "Federal",
-  "item": "DEA deadline for medical registrants to buy from and sell only to registered operators; operators ask the D.C. Circuit to pause the rules, DEA opposes (Nov 23)",
-  "upcoming": true,
-  "url": "https://www.marijuanamoment.net/dea-pushes-back-against-marijuana-businesses-legal-challenges-to-new-rescheduling-rules/"
+  "item": "DEA deadline for medical registrants to deal only with registered operators: the D.C. Circuit issued an administrative stay on Nov 25 (not a merits ruling) for timely applicants' state-licensed dealings with non-registrants while it weighs emergency stay motions",
+  "upcoming": false,
+  "url": "https://www.marijuanamoment.net/federal-court-pauses-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/"
  },
  {
   "id": "t37",
@@ -322,5 +322,14 @@
   "item": "Vireo and Planet 13 amend merger agreement to add Illinois IDFPR license-transfer approval as a closing condition",
   "upcoming": false,
   "url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926129125/tm2629937d1_ex2-1.htm"
+ },
+ {
+  "id": "t38",
+  "date": "2026-11-30",
+  "date_label": "Nov 30, 2026",
+  "category": "Deal",
+  "item": "Ayr Wellness agrees to acquire edibles brand Wana; subject to regulatory approvals and license transfers",
+  "upcoming": false,
+  "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/16579285/ayr-wellness-acquires-wana-adding-leading-independent-edibles-brand-to-growing-portfolio"
  }
 ]
