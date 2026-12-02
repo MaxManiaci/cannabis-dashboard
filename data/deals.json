@@ -562,13 +562,13 @@
   "state": "NY",
   "states": "NY",
   "type": "License and asset acquisition",
-  "value_usd_m": 4.5,
+  "value_usd_m": 3.0,
   "doors": 4,
-  "consideration": "~$4.5M incl. inventory adjustment ($3M on approval); ~$12M total project cost; $10M preferred equity from a capital partner",
-  "status": "Pending — definitive purchase agreements signed Nov 23, 2026 ($3.0M cash, excluding ~$1.5M paid in August); awaiting OCM change-of-control approval; Grown Rogue NY supports operations under an Aug 20 goods and services agreement",
+  "consideration": "$3.0M cash under the Nov 23 definitive agreements (excluding ~$1.5M paid to PharmaCann in August for use of working capital); Grown Rogue NY (51% Grown Rogue) is funded by a capital partner's $10M for 49% preferred equity plus up to $5M drawable term loan",
+  "status": "Pending — definitive purchase agreements signed Nov 23, 2026; awaiting OCM change-of-control approval and other closing conditions",
   "status_group": "Pending",
-  "source": "Grown Rogue releases (Aug 21 via Cannabis Business Times; Nov 23 via Newswire.ca)",
-  "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/15833228/grown-rogue-closes-initial-transactions-to-enter-new-york",
+  "source": "Grown Rogue release (Newswire.ca, Nov 23, 2026)",
+  "url": "https://www.newswire.ca/news-releases/grown-rogue-signs-definitive-agreements-for-planned-acquisition-of-the-licenses-and-select-assets-of-pharmacann-new-york-802138568.html",
   "retail_deal": false
  },
  {
