@@ -78,5 +78,21 @@
   "status": "Closed",
   "source": "Grown Rogue release via Cannabis Business Times",
   "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/15833228/grown-rogue-closes-initial-transactions-to-enter-new-york"
+ },
+ {
+  "id": "o06",
+  "date": "2026-07-27",
+  "date_label": "Jul 27, 2026",
+  "year": 2026,
+  "category": "Equity raise",
+  "company": "LEEF Brands",
+  "counterparty": "Investors led by Mindset Capital (Aaron Edelheit)",
+  "description": "Final closing of the preferred equity financing first announced Mar 12, 2026: 20.8M Series A-2 preferred shares sold at US$0.25 for US$5.2M cash (each convertible into one common share at US$0.25), bringing gross proceeds across all closings to about US$14.5M; proceeds fund a biomass processing and storage facility.",
+  "amount_usd_m": 14.5,
+  "state": "CA",
+  "states": "CA,NY",
+  "status": "Closed",
+  "source": "LEEF Brands releases (GlobeNewswire, May 6 and Jul 27, 2026)",
+  "url": "https://www.bnnbloomberg.ca/press-releases/2026/07/27/leef-brands-announces-us52-million-preferred-financing-to-purchase-processing-facility/"
  }
 ]
