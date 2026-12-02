@@ -1,11 +1,11 @@
 [
  {
-  "id": "n111",
+  "id": "n117",
   "date": "2026-11-27",
-  "tag": "Federal",
-  "headline": "D.C. Circuit stays DEA's restrictions on medical marijuana companies seeking federal registration while operator challenges proceed",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/"
+  "tag": "M&A",
+  "headline": "Aurora and Organigram set Dec. 23 votes on C$7.80/share deal, which Aurora's board calls superior to Curaleaf's bid",
+  "source": "Organigram/Aurora release (via Cannabis Business Times)",
+  "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/16579223/organigram-aurora-file-joint-management-information-circular-in-support-of-arrangement-agreement-to-establish-a-global-cannabis-leader"
  },
  {
   "id": "n116",
@@ -16,12 +16,20 @@
   "url": "https://marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027"
  },
  {
-  "id": "n113",
-  "date": "2026-11-24",
+  "id": "n111",
+  "date": "2026-11-27",
   "tag": "Federal",
-  "headline": "North Dakota, Utah and West Virginia file amicus brief backing operators' D.C. Circuit challenge to DEA rules",
+  "headline": "D.C. Circuit stays DEA's restrictions on medical marijuana companies seeking federal registration while operator challenges proceed",
   "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/gop-led-states-take-marijuana-businesses-side-in-legal-challenge-to-restrictive-dea-rules-under-rescheduling/"
+  "url": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/"
+ },
+ {
+  "id": "n118",
+  "date": "2026-11-24",
+  "tag": "Capital markets",
+  "headline": "Jushi to buy Illinois cultivation site for $6.5M cash, backed by up to $4.25M in added term loans",
+  "source": "Jushi release (via Cannabis Business Times)",
+  "url": "https://www.cannabisbusinesstimes.com/finance/news/16579221/jushi-holdings-provides-business-updates-on-illinois-acquisition-virginia-cultivation-financing"
  },
  {
   "id": "n114",
@@ -32,12 +40,12 @@
   "url": "https://www.marijuanamoment.net/north-carolina-officials-reveal-plan-for-state-controlled-marijuana-dispensaries/"
  },
  {
-  "id": "n112",
-  "date": "2026-11-23",
-  "tag": "M&A",
-  "headline": "Grown Rogue signs definitive deals for PharmaCann New York licenses, four Verilife stores and cultivation site; $3M cash",
-  "source": "Grown Rogue release (Cision)",
-  "url": "https://www.newswire.ca/news-releases/grown-rogue-signs-definitive-agreements-for-planned-acquisition-of-the-licenses-and-select-assets-of-pharmacann-new-york-802138568.html"
+  "id": "n113",
+  "date": "2026-11-24",
+  "tag": "Federal",
+  "headline": "North Dakota, Utah and West Virginia file amicus brief backing operators' D.C. Circuit challenge to DEA rules",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/gop-led-states-take-marijuana-businesses-side-in-legal-challenge-to-restrictive-dea-rules-under-rescheduling/"
  },
  {
   "id": "n115",
@@ -46,6 +54,14 @@
   "headline": "Illinois issues 148 medical licenses to adult-use dispensaries since Sept. 10, lifting medical dispensary count to 220",
   "source": "Illinois IDFPR",
   "url": "https://idfpr.illinois.gov/news/2026/idfpr-issues-over-100-medical-cannabis-expanstion-licenses-since-sept-10.html"
+ },
+ {
+  "id": "n112",
+  "date": "2026-11-23",
+  "tag": "M&A",
+  "headline": "Grown Rogue signs definitive deals for PharmaCann New York licenses, four Verilife stores and cultivation site; $3M cash",
+  "source": "Grown Rogue release (Cision)",
+  "url": "https://www.newswire.ca/news-releases/grown-rogue-signs-definitive-agreements-for-planned-acquisition-of-the-licenses-and-select-assets-of-pharmacann-new-york-802138568.html"
  },
  {
   "id": "n107",
@@ -182,21 +198,5 @@
   "headline": "Sixteen Democratic governors, led by Maryland's Wes Moore, urge Congress to pass SAFE Banking Act",
   "source": "Marijuana Moment",
   "url": "https://www.marijuanamoment.net/16-governors-from-across-the-u-s-push-congress-to-pass-marijuana-banking-bill/"
- },
- {
-  "id": "n92",
-  "date": "2026-11-10",
-  "tag": "Operators",
-  "headline": "Trulieve expands Georgia pharmacy channel, now supplying nearly 20 DEA-registered independent pharmacies",
-  "source": "Trulieve release (via Cannabis Business Times)",
-  "url": "https://www.cannabisbusinesstimes.com/us-states/georgia/news/16425029/trulieve-expands-medical-cannabis-access-through-riverside-pharmacy-in-gainesville-georgia"
- },
- {
-  "id": "n91",
-  "date": "2026-11-10",
-  "tag": "M&A",
-  "headline": "Curaleaf says its Aurora bid has all required German and Canadian competition clearances; offer open to Dec. 4",
-  "source": "Curaleaf release (via Cannabis Business Times)",
-  "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/16425027/curaleaf-receives-all-required-competition-law-clearances-for-proposed-acquisition-of-aurora-cannabis"
  }
 ]
