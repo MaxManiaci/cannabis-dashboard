@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:51:37Z",
+ "updated": "2026-12-03T21:02:00Z",
  "datasets": {
   "bid": {
    "title": "Curaleaf–Aurora bid terms",
@@ -57,9 +57,9 @@
    "rows": 6
   },
   "perf": {
-   "updated": "2026-12-02T16:51:37Z",
+   "updated": "2026-12-03T21:02:00Z",
    "title": "Stock prices for YTD performance",
-   "rows": 821
+   "rows": 830
   },
   "states": {
    "title": "State market and regulatory profiles",
