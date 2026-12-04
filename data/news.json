@@ -1,5 +1,53 @@
 [
  {
+  "id": "n121",
+  "date": "2026-12-04",
+  "tag": "Federal",
+  "headline": "Senate Intelligence Committee sets open hearing on China-linked criminal groups, including their role in illicit marijuana",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/gop-controlled-senate-committee-announces-hearing-on-chinese-role-in-u-s-marijuana-market"
+ },
+ {
+  "id": "n122",
+  "date": "2026-12-03",
+  "tag": "State",
+  "headline": "Florida AG sues Trulieve, Curaleaf, Rise, MÜV, Sunnyside and Surterra over alleged deceptive medical marketing",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics"
+ },
+ {
+  "id": "n123",
+  "date": "2026-12-03",
+  "tag": "Federal",
+  "headline": "Ohio Cannabis Coalition urges members to withdraw pending DEA registration applications, citing dual-use market uncertainty",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/marijuana-businesses-should-withdraw-applications-for-federal-registration-due-to-dea-rules-ohio-industry-group-says/"
+ },
+ {
+  "id": "n124",
+  "date": "2026-12-02",
+  "tag": "State",
+  "headline": "North Carolina Gov. Josh Stein backs ABC-style state-controlled adult-use cannabis sales ahead of council's Dec. 15 vote",
+  "source": "Marijuana Moment (via NC Newsline)",
+  "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/"
+ },
+ {
+  "id": "n125",
+  "date": "2026-12-01",
+  "tag": "Capital markets",
+  "headline": "BCB Bancorp to sell ~$70M of cannabis loans and transfer ~$77M deposits to unnamed federal bank; close 1H 2027",
+  "source": "BCB Bancorp release (GlobeNewswire)",
+  "url": "https://www.globenewswire.com/news-release/2026/12/01/3412788/34673/en/bcb-bancorp-inc-announces-definitive-agreement-to-sell-cannabis-business-related-commercial-loans-and-transfer-cannabis-business-related-deposits.html"
+ },
+ {
+  "id": "n126",
+  "date": "2026-12-01",
+  "tag": "Operators",
+  "headline": "Glass House names co-founder Graham Farrar CEO effective Jan. 1; Kyle Kazan moves to executive chairman",
+  "source": "Glass House Brands release (GlobeNewswire)",
+  "url": "https://www.globenewswire.com/news-release/2026/12/01/3412783/0/en/glass-house-brands-promotes-graham-farrar-to-chief-executive-officer.html"
+ },
+ {
   "id": "n120",
   "date": "2026-11-30",
   "tag": "State",
@@ -150,53 +198,5 @@
   "headline": "Virginia cannabis oversight commission recommends 2027 law changes, including barring legislators from industry stakes",
   "source": "Marijuana Moment",
   "url": "https://www.marijuanamoment.net/virginia-legislative-committee-recommends-changes-to-marijuana-legalization-law-for-2027-session/"
- },
- {
-  "id": "n102",
-  "date": "2026-11-13",
-  "tag": "State",
-  "headline": "Kansas Governor-elect Cindy Holscher backs legalizing marijuana, citing federal rescheduling",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/incoming-kansas-governor-wants-to-legalize-marijuana-saying-trumps-federal-move-eases-the-parth-for-state-action/"
- },
- {
-  "id": "n101",
-  "date": "2026-11-13",
-  "tag": "Federal",
-  "headline": "Senate appropriators keep state medical cannabis protections, drop House rider blocking rescheduling funds",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/senate-panel-proposes-extending-state-medical-marijuana-protections-without-houses-anti-rescheduling-provision/"
- },
- {
-  "id": "n103",
-  "date": "2026-11-12",
-  "tag": "Operators",
-  "headline": "Ascend Wellness Q3 revenue up 4.2% to $130M; adjusted EBITDA $31.1M, net loss $28M, 61 stores open",
-  "source": "AWH release (PR Newswire)",
-  "url": "https://www.prnewswire.com/news-releases/awh-reports-third-quarter-2026-financial-results-302938358.html"
- },
- {
-  "id": "n97",
-  "date": "2026-11-12",
-  "tag": "Operators",
-  "headline": "iAnthus Q3 revenue rises to $38.4M, adjusted EBITDA more than doubles to $5.2M; auditor PKFOD resigns",
-  "source": "iAnthus release (GlobeNewswire)",
-  "url": "https://www.globenewswire.com/news-release/2026/11/12/3402301/0/en/ianthus-reports-fiscal-third-quarter-2026-financial-results-and-change-in-auditor.html"
- },
- {
-  "id": "n104",
-  "date": "2026-11-11",
-  "tag": "Operators",
-  "headline": "MariMed posts record Q3 revenue of $44.2M, up 8.5%; adjusted EBITDA $4.7M, net loss $3.5M",
-  "source": "MariMed release (GlobeNewswire via MENAFN)",
-  "url": "https://menafn.com/1111949433/Marimed-Reports-Third-Quarter-2026-Earnings"
- },
- {
-  "id": "n96",
-  "date": "2026-11-11",
-  "tag": "Federal",
-  "headline": "DEA moves to reject medical registrations in CA, IL, DE, ND, OR and DC, citing dual-market and certification rules",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/dea-is-rejecting-medical-marijuana-businesses-that-want-federal-rescheduling-protections-in-multiple-states/"
  }
 ]
