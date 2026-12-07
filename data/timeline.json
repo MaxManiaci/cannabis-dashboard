@@ -76,9 +76,9 @@
   "date": "2026-12-04",
   "date_label": "Dec 4, 2026",
   "category": "Deal",
-  "item": "Curaleaf's take-over bid for Aurora expires (11:59pm MT)",
-  "upcoming": true,
-  "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/15836695/curaleaf-enhances-offer-to-acquire-aurora-cannabis-in-takeover-bid"
+  "item": "Curaleaf's take-over bid for Aurora was due to expire; on Dec 4 Curaleaf extended it to Jan 25, 2027 (11:59pm MT), terms unchanged",
+  "upcoming": false,
+  "url": "https://www.sec.gov/Archives/edgar/data/0001756770/000110465926134815/tm2631230d5_ex99-1.htm"
  },
  {
   "id": "t10",
@@ -331,5 +331,23 @@
   "item": "Ayr Wellness agrees to acquire edibles brand Wana; subject to regulatory approvals and license transfers",
   "upcoming": false,
   "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/16579285/ayr-wellness-acquires-wana-adding-leading-independent-edibles-brand-to-growing-portfolio"
+ },
+ {
+  "id": "t39",
+  "date": "2027-01-25",
+  "date_label": "Jan 25, 2027",
+  "category": "Deal",
+  "item": "Extended expiry of Curaleaf's take-over bid for Aurora (11:59pm MT), unless further extended or withdrawn",
+  "upcoming": true,
+  "url": "https://www.sec.gov/Archives/edgar/data/0001756770/000110465926134815/tm2631230d5_ex99-1.htm"
+ },
+ {
+  "id": "t40",
+  "date": "2026-12-15",
+  "date_label": "Dec 15, 2026",
+  "category": "Legislation",
+  "item": "North Carolina Advisory Council on Cannabis final 2026 meeting and vote on its recommendations; Gov. Stein backs an ABC-style state-controlled retail model",
+  "upcoming": true,
+  "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/"
  }
 ]

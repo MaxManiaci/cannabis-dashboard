@@ -378,5 +378,25 @@
   "use_of_proceeds": "Refinance certain subsidiary debt, working capital, capex, general corporate purposes and permitted acquisitions",
   "source": "Cannabis Business Times (Vireo release)",
   "url": "https://www.cannabisbusinesstimes.com/finance/news/15831979/vireo-growth-announces-assetbased-credit-facility"
+ },
+ {
+  "id": "f20",
+  "date": "2026-12-04",
+  "date_label": "Dec 4, 2026",
+  "year": 2026,
+  "issuer": "Grown Rogue",
+  "instrument": "Term loan (refinancing and upsize)",
+  "amount_usd_m": 17,
+  "rate_text": "8.0% fixed",
+  "rate_pct": 8.0,
+  "rate_type": "Fixed",
+  "maturity_label": "5-year term (Dec 2031)",
+  "security": "Not disclosed; guaranteed by Grown Rogue International and certain subsidiaries",
+  "lender_type": "Bank",
+  "lender": "FVCbank",
+  "issue_terms": "Interest-only for 12 months, then principal amortized on an 84-month schedule with the balance due at maturity; 1.0% origination fee and 1.3% broker fee; US$3.0M minimum cash balance; debt-to-EBITDA and fixed-charge-coverage covenants",
+  "use_of_proceeds": "Refinance existing debt, fund growth (including possible faster Minnesota capacity additions) and corporate infrastructure",
+  "source": "Grown Rogue release (Cision, Dec 7, 2026)",
+  "url": "https://www.newswire.ca/news-releases/grown-rogue-announces-debt-refinancing-and-upsize-and-executive-appointment-to-support-growth-832492532.html"
  }
 ]
