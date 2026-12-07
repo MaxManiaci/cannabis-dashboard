@@ -1,5 +1,53 @@
 [
  {
+  "id": "n130",
+  "date": "2026-12-07",
+  "tag": "State",
+  "headline": "Virginia keeps July 1, 2027 adult-use sales launch; state study eyes licenses from May 2027",
+  "source": "Virginia Mercury (via WYDaily)",
+  "url": "https://wydaily.com/latest/2026/12/07/state-wont-delay-july-2027-recreational-marijuana-sales-despite-concerns/"
+ },
+ {
+  "id": "n131",
+  "date": "2026-12-05",
+  "tag": "Operators",
+  "headline": "Good Day Farm, controlling ~61 of 224 Missouri dispensary licenses, defends structure against antitrust 'cartel' suits",
+  "source": "Marijuana Moment (via Missouri Independent)",
+  "url": "https://www.marijuanamoment.net/company-that-controls-more-than-a-quarter-of-missouri-marijuana-dispensaries-pushes-back-on-cartel-accusations/"
+ },
+ {
+  "id": "n132",
+  "date": "2026-12-04",
+  "tag": "Restructuring",
+  "headline": "Ascend Wellness to sell all Pennsylvania operations and Michigan retail, refocusing on IL, MA, NJ, OH and Maryland retail",
+  "source": "Ascend Wellness Holdings release (PR Newswire)",
+  "url": "https://www.prnewswire.com/news-releases/ascend-wellness-holdings-sharpens-focus-on-core-markets-with-announcement-of-intent-to-sell-pennsylvania-assets-and-michigan-retail-302958322.html"
+ },
+ {
+  "id": "n133",
+  "date": "2026-12-04",
+  "tag": "M&A",
+  "headline": "Curaleaf extends hostile Aurora offer to Jan. 25, 2027 with terms unchanged; Organigram deal vote Dec. 23",
+  "source": "Curaleaf release (PR Newswire)",
+  "url": "https://www.prnewswire.com/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-302958253.html"
+ },
+ {
+  "id": "n134",
+  "date": "2026-12-04",
+  "tag": "State",
+  "headline": "Indiana Sen. Mike Bohacek plans 2027 bill for medical marijuana sold via pharmacies, not dispensaries",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/indiana-gop-senator-announces-plan-to-legalize-medical-marijuana-sales-at-pharmacies/"
+ },
+ {
+  "id": "n135",
+  "date": "2026-12-04",
+  "tag": "Federal",
+  "headline": "Cannabis trade group ATACH opposes revised Sheehy-Klobuchar hemp bill as Dec. 11 hemp-THC ban nears",
+  "source": "The Marijuana Herald",
+  "url": "https://themarijuanaherald.com/2026/12/american-trade-association-for-cannabis-and-hemp-slams-bipartisan-hemp-guardrails-act-calls-it-a-handout-for-bad-actors/"
+ },
+ {
   "id": "n121",
   "date": "2026-12-04",
   "tag": "Federal",
@@ -150,53 +198,5 @@
   "headline": "Grown Rogue signs definitive deals for PharmaCann New York licenses, four Verilife stores and cultivation site; $3M cash",
   "source": "Grown Rogue release (Cision)",
   "url": "https://www.newswire.ca/news-releases/grown-rogue-signs-definitive-agreements-for-planned-acquisition-of-the-licenses-and-select-assets-of-pharmacann-new-york-802138568.html"
- },
- {
-  "id": "n107",
-  "date": "2026-11-23",
-  "tag": "Federal",
-  "headline": "DEA asks D.C. Circuit to deny operators' challenges to rescheduling registration rules; four Pennsylvania firms also suing",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/dea-pushes-back-against-marijuana-businesses-legal-challenges-to-new-rescheduling-rules/"
- },
- {
-  "id": "n109",
-  "date": "2026-11-20",
-  "tag": "State",
-  "headline": "Massachusetts Cannabis Control Commission unanimously approves drive-thru and curbside pickup rules for retailers",
-  "source": "WAMC",
-  "url": "https://wamc.org/news/2026-11-20/mass-regulators-approve-drive-thru-establishment-rules-for-cannabis-shops"
- },
- {
-  "id": "n108",
-  "date": "2026-11-20",
-  "tag": "State",
-  "headline": "Texas Governor-elect Gina Hinojosa says voters deserve a ballot on marijuana legalization; would need two-thirds legislative vote",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/texans-deserve-a-chance-to-vote-on-marijuana-legalization-at-the-ballot-new-governor-says/"
- },
- {
-  "id": "n110",
-  "date": "2026-11-19",
-  "tag": "Federal",
-  "headline": "USPS says medical marijuana remains nonmailable but is reviewing the policy after federal rescheduling",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/hemp-debate-could-upend-federal-funding-legislation-newsletter-november-19-2026/"
- },
- {
-  "id": "n106",
-  "date": "2026-11-19",
-  "tag": "Federal",
-  "headline": "Utah, Arizona and Oklahoma medical operators sue DEA in D.C. Circuit over Nov. 29 supply-chain sourcing directive",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/medical-marijuana-companies-sue-dea-in-federal-court-over-restrictions-it-imposed-for-rescheduling-protections/"
- },
- {
-  "id": "n105",
-  "date": "2026-11-16",
-  "tag": "Operators",
-  "headline": "Glass House Q3 revenue more than doubles to $56.8M; adjusted EBITDA $0.8M, net loss $10.1M, record biomass output",
-  "source": "Glass House Brands release (SEC 6-K)",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001848731/000184873126000040/glas2026q36-kerex991.htm"
  }
 ]
