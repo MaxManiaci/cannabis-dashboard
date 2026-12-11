@@ -18,6 +18,10 @@
 .cx { max-width: 1320px; margin-inline: auto; font-family: var(--font-sans); color: var(--color-fg); }
 .cx-head { display: flex; flex-direction: column; gap: var(--ui-gap-sm); margin-bottom: var(--ui-gap-lg); }
 .cx-title { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: var(--ui-font-size-title); line-height: 1.15; }
+.cx-brand { display: flex; align-items: center; justify-content: space-between; gap: var(--ui-gap-md); }
+.cx-brand .cx-title { flex: 1 1 auto; min-width: 0; }
+.cx-logo { flex: none; display: block; width: 12.87rem; height: 4.5rem; background-color: currentColor; -webkit-mask: url("assets/sharp-capital-logo.svg") center / contain no-repeat; mask: url("assets/sharp-capital-logo.svg") center / contain no-repeat; }
+@media (max-width: 640px) { .cx-logo { width: 8.58rem; height: 3rem; } }
 .cx-take { margin: 0; font-size: var(--ui-font-size-body); line-height: 1.5; max-width: 80ch; }
 .cx .cx-take b { font-weight: 600; }
 .cx-sub { margin: 0; color: var(--color-fg-muted); font-size: var(--ui-font-size-caption); max-width: 90ch; }
@@ -160,7 +164,10 @@ th[aria-sort="descending"] .cx-sortbtn::after { content: " ↓"; }
 
 <div class="cx" id="cx">
   <header class="cx-head" id="top">
-    <h1 class="cx-title" id="dash-title">US cannabis — investment banking dashboard</h1>
+    <div class="cx-brand">
+      <h1 class="cx-title" id="dash-title">US cannabis — investment banking dashboard</h1>
+      <span class="cx-logo" role="img" aria-label="Sharp Capital Advisors"></span>
+    </div>
     <p class="cx-take" id="takeaway">Tracked 2026 deal flow is led by <b class="dash-skeleton" data-source="headline" data-field="lead_states" data-row="0" data-fmt="text"></b> (<span class="dash-skeleton" data-source="headline" data-field="lead_count" data-row="0" data-fmt="int"></span> deals). Next dated catalyst, <b class="dash-skeleton" data-source="headline" data-field="next_date_label" data-row="0" data-fmt="text"></b> — <span class="dash-skeleton" data-source="headline" data-field="next_event" data-row="0" data-fmt="text"></span>.</p>
     <p class="cx-sub">Counts and totals are computed from the trackers on this page, which are researched from SEC filings, company releases, state regulators and trade press; stock prices are Yahoo Finance closes and fund data comes from AdvisorShares. Every row links to its source. Hemp is excluded. <span id="cx-updated"></span></p>
     <nav class="cx-tabs" role="tablist" aria-label="Dashboard pages">
