@@ -1,5 +1,13 @@
 [
  {
+  "id": "n140",
+  "date": "2026-12-10",
+  "tag": "M&A",
+  "headline": "Planet 13 stockholders approve Vireo Growth merger with ~98% support; closing awaits NV, FL and IL regulatory approvals",
+  "source": "Planet 13 Holdings Form 8-K (SEC)",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001813452/000143774926039398/plnh20261209_8k.htm"
+ },
+ {
   "id": "n136",
   "date": "2026-12-08",
   "tag": "Federal",
@@ -30,6 +38,14 @@
   "headline": "Pennsylvania Senate Democrats create Alcohol, Cannabis and Tobacco Committee, chaired by legalization backer Sen. Marty Flynn",
   "source": "Marijuana Moment",
   "url": "https://www.marijuanamoment.net/pennsylvania-senate-creates-new-marijuana-focused-committee-chaired-by-legalization-supporter/"
+ },
+ {
+  "id": "n141",
+  "date": "2026-12-07",
+  "tag": "M&A",
+  "headline": "Organigram wins German clearance for Aurora deal; boards reaffirm support despite Curaleaf's extended hostile bid",
+  "source": "Organigram release (Business Wire)",
+  "url": "https://www.businesswire.com/news/home/20261207440742/en/Organigram-Global-Receives-Clearance-from-German-Regulatory-Authority-for-Organigrams-Acquisition-of-Aurora-Boards-Unanimously-Recommend-Shareholders-Vote-FOR-the-Transaction"
  },
  {
   "id": "n131",
@@ -182,21 +198,5 @@
   "headline": "New Hampshire lawmakers file 2027 legalization bill requests; Democrats hold both chambers but Gov. Ayotte remains opposed",
   "source": "Marijuana Moment",
   "url": "https://marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027"
- },
- {
-  "id": "n111",
-  "date": "2026-11-27",
-  "tag": "Federal",
-  "headline": "D.C. Circuit stays DEA's restrictions on medical marijuana companies seeking federal registration while operator challenges proceed",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/court-blocks-dea-medical-cannabis-restrictions-newsletter-november-27-2026/"
- },
- {
-  "id": "n118",
-  "date": "2026-11-24",
-  "tag": "Capital markets",
-  "headline": "Jushi to buy Illinois cultivation site for $6.5M cash, backed by up to $4.25M in added term loans",
-  "source": "Jushi release (via Cannabis Business Times)",
-  "url": "https://www.cannabisbusinesstimes.com/finance/news/16579221/jushi-holdings-provides-business-updates-on-illinois-acquisition-virginia-cultivation-financing"
  }
 ]
