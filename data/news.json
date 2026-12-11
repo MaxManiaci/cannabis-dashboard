@@ -1,11 +1,35 @@
 [
  {
+  "id": "n136",
+  "date": "2026-12-08",
+  "tag": "Federal",
+  "headline": "D.C. Circuit lifts stay, letting DEA restrictions on medical marijuana registrants take effect while challenges continue",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/federal-court-lifts-block-on-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/"
+ },
+ {
   "id": "n130",
   "date": "2026-12-07",
   "tag": "State",
   "headline": "Virginia keeps July 1, 2027 adult-use sales launch; state study eyes licenses from May 2027",
   "source": "Virginia Mercury (via WYDaily)",
   "url": "https://wydaily.com/latest/2026/12/07/state-wont-delay-july-2027-recreational-marijuana-sales-despite-concerns/"
+ },
+ {
+  "id": "n137",
+  "date": "2026-12-07",
+  "tag": "Capital markets",
+  "headline": "Grown Rogue closes $17M five-year 8% term loan from FVCbank to refinance debt and fund Minnesota growth",
+  "source": "Grown Rogue release (Cision)",
+  "url": "https://www.newswire.ca/news-releases/grown-rogue-announces-debt-refinancing-and-upsize-and-executive-appointment-to-support-growth-832492532.html"
+ },
+ {
+  "id": "n138",
+  "date": "2026-12-07",
+  "tag": "State",
+  "headline": "Pennsylvania Senate Democrats create Alcohol, Cannabis and Tobacco Committee, chaired by legalization backer Sen. Marty Flynn",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/pennsylvania-senate-creates-new-marijuana-focused-committee-chaired-by-legalization-supporter/"
  },
  {
   "id": "n131",
@@ -54,6 +78,14 @@
   "headline": "Senate Intelligence Committee sets open hearing on China-linked criminal groups, including their role in illicit marijuana",
   "source": "Marijuana Moment",
   "url": "https://www.marijuanamoment.net/gop-controlled-senate-committee-announces-hearing-on-chinese-role-in-u-s-marijuana-market"
+ },
+ {
+  "id": "n139",
+  "date": "2026-12-04",
+  "tag": "State",
+  "headline": "Connecticut AG settles gun-jumping and antitrust case with seven cannabis entities; ~$656K penalty, mostly suspended",
+  "source": "Connecticut Attorney General",
+  "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-judgment-on-cannabis-industry-gun-jumping-and-antitrust-violations"
  },
  {
   "id": "n127",
@@ -166,37 +198,5 @@
   "headline": "Jushi to buy Illinois cultivation site for $6.5M cash, backed by up to $4.25M in added term loans",
   "source": "Jushi release (via Cannabis Business Times)",
   "url": "https://www.cannabisbusinesstimes.com/finance/news/16579221/jushi-holdings-provides-business-updates-on-illinois-acquisition-virginia-cultivation-financing"
- },
- {
-  "id": "n114",
-  "date": "2026-11-24",
-  "tag": "State",
-  "headline": "North Carolina cannabis council drafts state-controlled adult-use model with licensed private retailers; final report due Dec. 31",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/north-carolina-officials-reveal-plan-for-state-controlled-marijuana-dispensaries/"
- },
- {
-  "id": "n113",
-  "date": "2026-11-24",
-  "tag": "Federal",
-  "headline": "North Dakota, Utah and West Virginia file amicus brief backing operators' D.C. Circuit challenge to DEA rules",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/gop-led-states-take-marijuana-businesses-side-in-legal-challenge-to-restrictive-dea-rules-under-rescheduling/"
- },
- {
-  "id": "n115",
-  "date": "2026-11-23",
-  "tag": "State",
-  "headline": "Illinois issues 148 medical licenses to adult-use dispensaries since Sept. 10, lifting medical dispensary count to 220",
-  "source": "Illinois IDFPR",
-  "url": "https://idfpr.illinois.gov/news/2026/idfpr-issues-over-100-medical-cannabis-expanstion-licenses-since-sept-10.html"
- },
- {
-  "id": "n112",
-  "date": "2026-11-23",
-  "tag": "M&A",
-  "headline": "Grown Rogue signs definitive deals for PharmaCann New York licenses, four Verilife stores and cultivation site; $3M cash",
-  "source": "Grown Rogue release (Cision)",
-  "url": "https://www.newswire.ca/news-releases/grown-rogue-signs-definitive-agreements-for-planned-acquisition-of-the-licenses-and-select-assets-of-pharmacann-new-york-802138568.html"
  }
 ]

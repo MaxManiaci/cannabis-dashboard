@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:50:13Z",
+ "updated": "2026-12-11T16:51:17Z",
  "datasets": {
   "bid": {
    "title": "Curaleaf–Aurora bid terms",
@@ -48,7 +48,7 @@
   },
   "news": {
    "title": "Cannabis headlines",
-   "updated": "2026-12-07T18:49:51Z",
+   "updated": "2026-12-11T16:51:30Z",
    "rows": 25
   },
   "otherdeals": {
