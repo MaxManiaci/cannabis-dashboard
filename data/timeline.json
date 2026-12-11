@@ -85,9 +85,9 @@
   "date": "2026-12-11",
   "date_label": "Dec 11, 2026",
   "category": "Federal",
-  "item": "Federal intoxicating-hemp THC restrictions take effect (phase one began Nov 12) — same day as the next federal funding deadline; Senate Hemp Guardrails Act (Nov 17) would replace the ban with regulation",
+  "item": "Federal intoxicating-hemp THC restrictions take effect (phase one began Nov 12) — same day as the federal funding deadline; the stopgap the House passed Dec 9 (344-74, funding through Mar 19, 2027) and the Senate committee package (Dec 8) include no hemp delay; Senate vote pending",
   "upcoming": true,
-  "url": "https://cannabisbusinesstimes.com/hemp/news/16541927/us-senators-finalize-plan-to-rescue-hemp-products-from-ban"
+  "url": "https://www.cannabisbusinesstimes.com/hemp/news/16580864/house-passes-funding-bill-omits-hemp-product-rescue-plan-senate-could-follow"
  },
  {
   "id": "t12",
@@ -247,8 +247,8 @@
   "date": "2026-12-10",
   "date_label": "Dec 10, 2026",
   "category": "Deal",
-  "item": "Planet 13 special meeting to vote on the Vireo Growth merger",
-  "upcoming": true,
+  "item": "Planet 13 special meeting scheduled to vote on the Vireo Growth merger; result not yet announced",
+  "upcoming": false,
   "url": "https://www.sec.gov/Archives/edgar/data/0001813452/000110465926121478/tm2621776-7_defm14a.htm"
  },
  {
@@ -349,5 +349,23 @@
   "item": "North Carolina Advisory Council on Cannabis final 2026 meeting and vote on its recommendations; Gov. Stein backs an ABC-style state-controlled retail model",
   "upcoming": true,
   "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/"
+ },
+ {
+  "id": "t41",
+  "date": "2026-12-08",
+  "date_label": "Dec 8, 2026",
+  "category": "Federal",
+  "item": "D.C. Circuit denies operators' emergency stay motions and lifts its Nov 25 administrative stay; DEA's timely-applicant dealing rule takes effect pending the merits case",
+  "upcoming": false,
+  "url": "https://vicentellp.com/insights/dc-circuit-court-denies-stay-on-deas-timely-applicant-guidance/"
+ },
+ {
+  "id": "t42",
+  "date": "2026-12-07",
+  "date_label": "Dec 7, 2026",
+  "category": "Deal",
+  "item": "Organigram receives German regulatory clearance for its Aurora acquisition; court, shareholder and Canadian Competition Act approvals remain, close expected Jan 2027",
+  "upcoming": false,
+  "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/07/organigram-global-receives-clearance-from-german-regulatory-authority-for-organigrams-acquisition-of-aurora-boards-unanimously-recommend-shareholders-vote-for-the-transaction/"
  }
 ]
