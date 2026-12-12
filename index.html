@@ -52,8 +52,9 @@
 .cx-table .num { text-align: right; white-space: nowrap; }
 .cx-table td.cx-terms { min-width: 16rem; color: var(--color-fg-muted); }
 .cx-table td.cx-nowrap { white-space: nowrap; }
-.cx-table a, .cx-news a, .cx-tl a, .cx-detail a, .cx-list a { color: inherit; text-decoration: underline; text-decoration-color: var(--color-border-line); text-underline-offset: 2px; }
-.cx-table a:hover, .cx-news a:hover, .cx-tl a:hover, .cx-detail a:hover, .cx-list a:hover { text-decoration-color: currentColor; }
+.cx-table a, .cx-news a, .cx-tl a, .cx-detail a, .cx-list a, .cx-sharp a { color: inherit; text-decoration: underline; text-decoration-color: var(--color-border-line); text-underline-offset: 2px; }
+.cx-table a:hover, .cx-news a:hover, .cx-tl a:hover, .cx-detail a:hover, .cx-list a:hover, .cx-sharp a:hover { text-decoration-color: currentColor; }
+@media (min-width: 900px) { .cx-sharp { grid-column: span 2; } }
 .cx-sortbtn { all: unset; cursor: pointer; }
 .cx-sortbtn:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
 th[aria-sort="ascending"] .cx-sortbtn::after { content: " ↑"; }
@@ -252,6 +253,27 @@ th[aria-sort="descending"] .cx-sortbtn::after { content: " ↓"; }
 
   <!-- M&A -->
   <section class="cx-page" id="ma" role="tabpanel" aria-labelledby="tab-ma" hidden>
+    <div class="cx-kpis" id="ma-kpis">
+      <div class="cx-card cx-kpi" id="kpi-ma-count">
+        <div class="cx-kl">M&amp;A transactions, 2026 YTD</div>
+        <div class="cx-kv dash-skeleton" data-source="ma_summary" data-field="us" data-row="0" data-fmt="int"></div>
+        <p class="cx-note"><span data-source="ma_summary" data-field="us_closed" data-row="0" data-fmt="int"></span> closed · <span data-source="ma_summary" data-field="us_pending" data-row="0" data-fmt="int"></span> pending · plus <span data-source="ma_summary" data-field="cross_border" data-row="0" data-fmt="int"></span> cross-border</p>
+        <p class="cx-period">US deals in the tracker below</p>
+      </div>
+      <div class="cx-card cx-kpi" id="kpi-ma-value">
+        <div class="cx-kl">M&amp;A value, 2026 YTD</div>
+        <div class="cx-kv dash-skeleton" data-source="ma_value" data-field="value_m" data-row="0" data-fmt="usdBM"></div>
+        <p class="cx-note">Disclosed headline value of <span data-source="ma_value" data-field="valued" data-row="0" data-fmt="int"></span> of <span data-source="ma_value" data-field="deals" data-row="0" data-fmt="int"></span> US deals</p>
+        <p class="cx-period">Announced or closed; most private deals disclose no value</p>
+      </div>
+      <div class="cx-card cx-kpi cx-sharp" id="kpi-sharp">
+        <div class="cx-kl">Latest Sharp Capital deal</div>
+        <div class="cx-kv cx-kv-sm">S1 Enterprises (Illicit) sale to its ESOP</div>
+        <p class="cx-note">Sharp advised S1 Enterprises, parent of the Illicit brand, on the sale of 100% of its equity to an employee stock ownership plan covering its Missouri and New Jersey operations and more than 500 employees. The company called it the largest ESOP in U.S. cannabis.</p>
+        <p class="cx-period">Announced Jan 5, 2026 · <a href="https://www.sharpca.com/post/illicit-brand-parent-company-s1-enterprises-launches-largest-employee-stock-ownership-plan-in-u-s-cannabis-industry" target="_blank" rel="noopener">Details on sharpca.com</a></p>
+      </div>
+    </div>
+
     <div class="cx-grid">
       <div class="cx-card" id="card-dealmap">
         <h2>Where 2026 deals are happening</h2>
@@ -271,12 +293,12 @@ th[aria-sort="descending"] .cx-sortbtn::after { content: " ↓"; }
       <div class="cx-cardhead">
         <h2>Transaction tracker</h2>
         <div class="cx-controls">
-          <input type="search" class="cx-search" id="deal-search" placeholder="Search acquirer, target, terms" aria-label="Search deals">
+          <input type="search" class="cx-search" id="deal-search" placeholder="Search acquirer, target, banker, terms" aria-label="Search deals">
           <div class="cx-chips" id="deal-status" role="group" aria-label="Deal status"></div>
           <button type="button" class="cx-chip" id="deal-state-clear" aria-pressed="true" hidden></button>
         </div>
       </div>
-      <p class="cx-note"><span data-source="ma_summary" data-field="us" data-row="0" data-fmt="int"></span> US and <span data-source="ma_summary" data-field="cross_border" data-row="0" data-fmt="int"></span> cross-border transactions. Value is headline consideration in US$ millions where disclosed. Scroll sideways for terms and sources.</p>
+      <p class="cx-note"><span data-source="ma_summary" data-field="us" data-row="0" data-fmt="int"></span> US and <span data-source="ma_summary" data-field="cross_border" data-row="0" data-fmt="int"></span> cross-border transactions. Value is headline consideration in US$ millions where disclosed. Investment bankers are the financial advisors named in releases and filings. Scroll sideways for terms and sources.</p>
       <div class="cx-tablewrap cx-tall"><table class="cx-table" id="tbl-deals" data-source="deals" data-row-key="id"></table></div>
     </div>
 
@@ -592,6 +614,16 @@ th[aria-sort="descending"] .cx-sortbtn::after { content: " ↓"; }
       const y = deals.filter(inYear);
       const us = y.filter((d) => d.region === 'US');
       return [{ us: us.length, us_closed: us.filter((d) => d.status_group === 'Closed').length, us_pending: us.filter((d) => d.status_group !== 'Closed').length, cross_border: y.length - us.length, total: y.length }];
+    },
+  });
+  dash.calc('ma_value', {
+    title: 'M&A value',
+    description: `Disclosed headline value of tracked US ${YEAR} M&A (announced or closed; open bids excluded), and how many of those deals disclosed a value.`,
+    inputs: ['deals'],
+    fn: (deals) => {
+      const us = deals.filter((d) => inYear(d) && d.region === 'US' && d.status_group !== 'Open bid');
+      const valued = us.filter((d) => isNum(d.value_usd_m));
+      return [{ value_m: d3.sum(valued, (d) => Number(d.value_usd_m)), valued: valued.length, deals: us.length }];
     },
   });
   dash.calc('activity', {
@@ -1243,7 +1275,7 @@ th[aria-sort="descending"] .cx-sortbtn::after { content: " ↓"; }
       const rows = deals.filter((d) =>
         (status === 'All' || d.status_group === status) &&
         (!p.deal_state || String(d.states || '').split(/[,;]\s*/).includes(p.deal_state)) &&
-        (!q || [d.buyer, d.target, d.consideration, d.type, d.states, d.status].join(' ').toLowerCase().includes(q)));
+        (!q || [d.buyer, d.target, d.consideration, d.type, d.states, d.status, d.advisors].join(' ').toLowerCase().includes(q)));
       drawTable(tDeals, rows, [
         { field: 'date_label', label: 'Date', sortBy: (d) => d.date, cls: 'cx-nowrap' },
         { field: 'buyer', label: 'Acquirer' },
@@ -1254,10 +1286,11 @@ th[aria-sort="descending"] .cx-sortbtn::after { content: " ↓"; }
         { field: 'value_usd_m', label: 'Value ($M)', num: true, fmt: fmtM, sortBy: (d) => (isNum(d.value_usd_m) ? Number(d.value_usd_m) : null) },
         { field: 'doors', label: 'Stores', num: true, fmt: (v) => FMT.int(v), sortBy: (d) => (isNum(d.doors) ? Number(d.doors) : null) },
         { field: 'status', label: 'Status' },
+        { field: 'advisors', label: 'Investment bankers' },
         { field: 'consideration', label: 'Terms', wide: true, cls: 'cx-terms' },
         { field: 'source', label: 'Source', href: 'url', cls: 'cx-nowrap' },
       ], 'id');
-      if (!rows.length) { const b = tDeals.tBodies[0]; const tr = b.insertRow(); const td = tr.insertCell(); td.colSpan = 11; td.className = 'cx-empty'; td.textContent = 'No deals match these filters.'; }
+      if (!rows.length) { const b = tDeals.tBodies[0]; const tr = b.insertRow(); const td = tr.insertCell(); td.colSpan = 12; td.className = 'cx-empty'; td.textContent = 'No deals match these filters.'; }
     }
 
     const tOther = document.getElementById('tbl-other');
