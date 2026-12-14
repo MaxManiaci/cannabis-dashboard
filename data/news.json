@@ -1,5 +1,29 @@
 [
  {
+  "id": "n142",
+  "date": "2026-12-10",
+  "tag": "Federal",
+  "headline": "FinCEN replaces 2014 marijuana banking guidance; pledges no enforcement against banks serving DEA-registered medical operators",
+  "source": "FinCEN (U.S. Treasury)",
+  "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses"
+ },
+ {
+  "id": "n143",
+  "date": "2026-12-10",
+  "tag": "M&A",
+  "headline": "Curaleaf buys $60M option for up to 100% of Treevana Remedy, one of six Georgia medical production licensees",
+  "source": "Curaleaf release (PR Newswire)",
+  "url": "https://www.prnewswire.com/news-releases/curaleaf-acquires-option-to-purchase-treevana-remedys-medical-cannabis-license-in-georgia-302963775.html"
+ },
+ {
+  "id": "n144",
+  "date": "2026-12-10",
+  "tag": "State",
+  "headline": "Iowa Gov.-elect Rob Sand plans adult-use legalization bill, saying GOP-led legislature has the votes",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/iowa-legislature-has-enough-support-to-pass-a-marijuana-legalization-bill-new-governor-says/"
+ },
+ {
   "id": "n140",
   "date": "2026-12-10",
   "tag": "M&A",
@@ -168,35 +192,11 @@
   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412783/0/en/glass-house-brands-promotes-graham-farrar-to-chief-executive-officer.html"
  },
  {
-  "id": "n120",
-  "date": "2026-11-30",
-  "tag": "State",
-  "headline": "Indiana Sen. Fady Qaddoura drafting 2027 medical cannabis legalization bill, seeking Republican input",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/indiana-senator-previews-bill-to-legalize-medical-marijuana-in-2027/"
- },
- {
   "id": "n119",
   "date": "2026-11-30",
   "tag": "M&A",
   "headline": "Ayr Wellness agrees to acquire Colorado-based edibles brand Wana; terms undisclosed, pending regulatory approvals",
   "source": "Ayr Wellness release (via Cannabis Business Times)",
   "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/16579285/ayr-wellness-acquires-wana-adding-leading-independent-edibles-brand-to-growing-portfolio"
- },
- {
-  "id": "n117",
-  "date": "2026-11-27",
-  "tag": "M&A",
-  "headline": "Aurora and Organigram set Dec. 23 votes on C$7.80/share deal, which Aurora's board calls superior to Curaleaf's bid",
-  "source": "Organigram/Aurora release (via Cannabis Business Times)",
-  "url": "https://www.cannabisbusinesstimes.com/business-issues-benchmarks/mergers-and-acquisitions/news/16579223/organigram-aurora-file-joint-management-information-circular-in-support-of-arrangement-agreement-to-establish-a-global-cannabis-leader"
- },
- {
-  "id": "n116",
-  "date": "2026-11-27",
-  "tag": "State",
-  "headline": "New Hampshire lawmakers file 2027 legalization bill requests; Democrats hold both chambers but Gov. Ayotte remains opposed",
-  "source": "Marijuana Moment",
-  "url": "https://marijuanamoment.net/bipartisan-new-hampshire-lawmakers-file-marijuana-legalization-and-psychedelics-bill-requests-for-2027"
  }
 ]
