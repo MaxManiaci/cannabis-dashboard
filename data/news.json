@@ -1,5 +1,13 @@
 [
  {
+  "id": "n156",
+  "date": "2026-12-14",
+  "tag": "State",
+  "headline": "Census data: state cannabis excise collections top $3.6B over past year; Q3 2026 at $884.6M, up 6.9% YoY",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year-new-federal-data-shows/"
+ },
+ {
   "id": "n151",
   "date": "2026-12-14",
   "tag": "Operators",
@@ -8,12 +16,52 @@
   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420683/0/en/leef-brands-completes-processing-facility-acquisition-positioning-the-company-for-expanded-cultivation-and-improved-operating-economics.html"
  },
  {
+  "id": "n155",
+  "date": "2026-12-13",
+  "tag": "Federal",
+  "headline": "California Gov. Newsom says he would push national marijuana legalization if elected president",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/"
+ },
+ {
+  "id": "n154",
+  "date": "2026-12-13",
+  "tag": "State",
+  "headline": "Virginia opens social equity verification portal; microbusiness applications open Feb. 1, licenses from May 1",
+  "source": "Marijuana Moment (via Virginia Mercury)",
+  "url": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/"
+ },
+ {
+  "id": "n153",
+  "date": "2026-12-12",
+  "tag": "State",
+  "headline": "New Jersey CRC doubles social equity excise fee to $5 per ounce, far below the ~$60 cap",
+  "source": "Marijuana Moment (via New Jersey Monitor)",
+  "url": "https://www.marijuanamoment.net/new-jersey-regulators-double-marijuana-equity-tax-but-stop-short-of-maximum-rate/"
+ },
+ {
+  "id": "n152",
+  "date": "2026-12-11",
+  "tag": "State",
+  "headline": "Massachusetts CCC issues municipal guidance letting towns authorize consumption lounges and events before state licensing opens",
+  "source": "The Marijuana Herald",
+  "url": "https://themarijuanaherald.com/2026/12/massachusetts-releases-guidance-for-cities-and-towns-to-authorize-marijuana-lounges-and-consumption-events/"
+ },
+ {
   "id": "n150",
   "date": "2026-12-11",
   "tag": "Federal",
   "headline": "Four medical operators seek full D.C. Circuit rehearing to block DEA supply-chain restrictions; Utah, ND, WV back them",
   "source": "The Marijuana Herald",
   "url": "https://themarijuanaherald.com/2026/12/marijuana-companies-file-emergency-petition-seeking-full-federal-appeals-court-review-of-dea-supply-chain-restrictions/"
+ },
+ {
+  "id": "n157",
+  "date": "2026-12-10",
+  "tag": "State",
+  "headline": "Oklahoma OMMA recalls pre-rolls from GD Cannabis Processing after randomized retests find excess pesticides",
+  "source": "Oklahoma Medical Marijuana Authority",
+  "url": "https://oklahoma.gov/omma/about/news/2026/recall-issued-for-pre-rolls-processed-by-gd-cannabis-processing-llc-paaa-pqg6-pqlj.html"
  },
  {
   "id": "n146",
@@ -150,53 +198,5 @@
   "headline": "Curaleaf extends hostile Aurora offer to Jan. 25, 2027 with terms unchanged; Organigram deal vote Dec. 23",
   "source": "Curaleaf release (PR Newswire)",
   "url": "https://www.prnewswire.com/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-302958253.html"
- },
- {
-  "id": "n134",
-  "date": "2026-12-04",
-  "tag": "State",
-  "headline": "Indiana Sen. Mike Bohacek plans 2027 bill for medical marijuana sold via pharmacies, not dispensaries",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/indiana-gop-senator-announces-plan-to-legalize-medical-marijuana-sales-at-pharmacies/"
- },
- {
-  "id": "n135",
-  "date": "2026-12-04",
-  "tag": "Federal",
-  "headline": "Cannabis trade group ATACH opposes revised Sheehy-Klobuchar hemp bill as Dec. 11 hemp-THC ban nears",
-  "source": "The Marijuana Herald",
-  "url": "https://themarijuanaherald.com/2026/12/american-trade-association-for-cannabis-and-hemp-slams-bipartisan-hemp-guardrails-act-calls-it-a-handout-for-bad-actors/"
- },
- {
-  "id": "n121",
-  "date": "2026-12-04",
-  "tag": "Federal",
-  "headline": "Senate Intelligence Committee sets open hearing on China-linked criminal groups, including their role in illicit marijuana",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/gop-controlled-senate-committee-announces-hearing-on-chinese-role-in-u-s-marijuana-market"
- },
- {
-  "id": "n139",
-  "date": "2026-12-04",
-  "tag": "State",
-  "headline": "Connecticut AG settles gun-jumping and antitrust case with seven cannabis entities; ~$656K penalty, mostly suspended",
-  "source": "Connecticut Attorney General",
-  "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-judgment-on-cannabis-industry-gun-jumping-and-antitrust-violations"
- },
- {
-  "id": "n127",
-  "date": "2026-12-03",
-  "tag": "State",
-  "headline": "New York's Office of Cannabis Management to host Dec. 8 banking summit linking licensees with financial institutions",
-  "source": "The Marijuana Herald",
-  "url": "https://themarijuanaherald.com/2026/12/new-york-marijuana-regulators-to-host-cannabis-banking-summit-on-december-8/"
- },
- {
-  "id": "n122",
-  "date": "2026-12-03",
-  "tag": "State",
-  "headline": "Florida AG sues Trulieve, Curaleaf, Rise, MÜV, Sunnyside and Surterra over alleged deceptive medical marketing",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics"
  }
 ]
