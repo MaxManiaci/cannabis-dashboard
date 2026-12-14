@@ -1,5 +1,53 @@
 [
  {
+  "id": "n151",
+  "date": "2026-12-14",
+  "tag": "Operators",
+  "headline": "LEEF Brands completes Arvin, California processing facility purchase, plans to farm full 180 permitted acres in 2027",
+  "source": "LEEF Brands release (GlobeNewswire)",
+  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420683/0/en/leef-brands-completes-processing-facility-acquisition-positioning-the-company-for-expanded-cultivation-and-improved-operating-economics.html"
+ },
+ {
+  "id": "n150",
+  "date": "2026-12-11",
+  "tag": "Federal",
+  "headline": "Four medical operators seek full D.C. Circuit rehearing to block DEA supply-chain restrictions; Utah, ND, WV back them",
+  "source": "The Marijuana Herald",
+  "url": "https://themarijuanaherald.com/2026/12/marijuana-companies-file-emergency-petition-seeking-full-federal-appeals-court-review-of-dea-supply-chain-restrictions/"
+ },
+ {
+  "id": "n146",
+  "date": "2026-12-10",
+  "tag": "State",
+  "headline": "NY Gov. Hochul proposes halving adult-use cultivation license fees in 43-item cannabis fee and fine reset",
+  "source": "MJBizDaily",
+  "url": "https://mjbizdaily.com/news/new-york-governor-proposes-cutting-cannabis-cultivation-license-fees-in-half/619554/"
+ },
+ {
+  "id": "n147",
+  "date": "2026-12-10",
+  "tag": "State",
+  "headline": "New Jersey Senate Judiciary advances S5076 overhaul: B2B sampling, 30-day supplier credit cap, longer product shelf life",
+  "source": "The Marijuana Herald",
+  "url": "https://themarijuanaherald.com/2026/12/new-jersey-senate-committee-approves-marijuana-industry-overhaul-including-trade-credit-system-and-product-sampling/"
+ },
+ {
+  "id": "n148",
+  "date": "2026-12-10",
+  "tag": "State",
+  "headline": "Massachusetts CCC releases 157-page draft rule overhaul allowing discounts, loyalty programs and seed sales; final vote eyed March",
+  "source": "The Marijuana Herald",
+  "url": "https://themarijuanaherald.com/2026/12/massachusetts-releases-157-page-marijuana-regulatory-overhaul-allowing-discounts-loyalty-programs-and-seed-sales/"
+ },
+ {
+  "id": "n149",
+  "date": "2026-12-10",
+  "tag": "State",
+  "headline": "Michigan Court of Appeals rules cannabis grow sites are agricultural property, opening potential local tax relief",
+  "source": "MJBizDaily",
+  "url": "https://mjbizdaily.com/news/michigan-marijuana-growers-could-see-property-tax-relief-after-court-ruling/619571/"
+ },
+ {
   "id": "n142",
   "date": "2026-12-10",
   "tag": "Federal",
@@ -150,53 +198,5 @@
   "headline": "Florida AG sues Trulieve, Curaleaf, Rise, MÜV, Sunnyside and Surterra over alleged deceptive medical marketing",
   "source": "Marijuana Moment",
   "url": "https://www.marijuanamoment.net/florida-attorney-general-sues-major-marijuana-companies-over-alleged-deceptive-marketing-tactics"
- },
- {
-  "id": "n123",
-  "date": "2026-12-03",
-  "tag": "Federal",
-  "headline": "Ohio Cannabis Coalition urges members to withdraw pending DEA registration applications, citing dual-use market uncertainty",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/marijuana-businesses-should-withdraw-applications-for-federal-registration-due-to-dea-rules-ohio-industry-group-says/"
- },
- {
-  "id": "n128",
-  "date": "2026-12-02",
-  "tag": "State",
-  "headline": "Pennsylvania lawmakers circulate 2027 bill memos: state-store legalization, decriminalization and a new Cannabis Control Board",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/bipartisan-pennsylvania-lawmakers-announce-new-marijuana-bills-for-2027/"
- },
- {
-  "id": "n124",
-  "date": "2026-12-02",
-  "tag": "State",
-  "headline": "North Carolina Gov. Josh Stein backs ABC-style state-controlled adult-use cannabis sales ahead of council's Dec. 15 vote",
-  "source": "Marijuana Moment (via NC Newsline)",
-  "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/"
- },
- {
-  "id": "n129",
-  "date": "2026-12-01",
-  "tag": "Federal",
-  "headline": "Massachusetts operator Holistic Health Group petitions CMS for safe harbor letting hospitals administer medical cannabis",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/medical-marijuana-company-petitions-feds-to-let-hospitals-administer-it-without-being-punished/"
- },
- {
-  "id": "n125",
-  "date": "2026-12-01",
-  "tag": "Capital markets",
-  "headline": "BCB Bancorp to sell ~$70M of cannabis loans and transfer ~$77M deposits to unnamed federal bank; close 1H 2027",
-  "source": "BCB Bancorp release (GlobeNewswire)",
-  "url": "https://www.globenewswire.com/news-release/2026/12/01/3412788/34673/en/bcb-bancorp-inc-announces-definitive-agreement-to-sell-cannabis-business-related-commercial-loans-and-transfer-cannabis-business-related-deposits.html"
- },
- {
-  "id": "n126",
-  "date": "2026-12-01",
-  "tag": "Operators",
-  "headline": "Glass House names co-founder Graham Farrar CEO effective Jan. 1; Kyle Kazan moves to executive chairman",
-  "source": "Glass House Brands release (GlobeNewswire)",
-  "url": "https://www.globenewswire.com/news-release/2026/12/01/3412783/0/en/glass-house-brands-promotes-graham-farrar-to-chief-executive-officer.html"
  }
 ]
