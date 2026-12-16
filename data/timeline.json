@@ -346,8 +346,8 @@
   "date": "2026-12-15",
   "date_label": "Dec 15, 2026",
   "category": "Legislation",
-  "item": "North Carolina Advisory Council on Cannabis final 2026 meeting and vote on its recommendations; Gov. Stein backs an ABC-style state-controlled retail model",
-  "upcoming": true,
+  "item": "North Carolina Advisory Council on Cannabis held its final 2026 meeting on its recommendations (outcome not yet published); Gov. Stein backs an ABC-style state-controlled retail model",
+  "upcoming": false,
   "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/"
  },
  {
@@ -394,5 +394,14 @@
   "item": "Virginia Cannabis Control Authority Board expected to vote on its revised adult-use regulations (Dec 3 draft: initial 163-store retail cap in four regions); rules to take effect in January 2027",
   "upcoming": true,
   "url": "https://foleyhoag.com/news-and-insights/blogs/cannabis-and-the-law/2026/december/virginia-cannabis-control-authority-releases-revised-draft-adult-use-regulations/"
+ },
+ {
+  "id": "t46",
+  "date": "2026-12-14",
+  "date_label": "Dec 14, 2026",
+  "category": "Deal",
+  "item": "Vireo Growth completes its all-stock acquisition of Planet 13 (Florida, Nevada and Illinois dispensaries); Planet 13 delisted from the CSE",
+  "upcoming": false,
+  "url": "https://www.sec.gov/Archives/edgar/data/0001813452/000143774926039736/plnh20261212_8k.htm"
  }
 ]

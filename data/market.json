@@ -2,23 +2,23 @@
  {
   "ticker": "MSOS",
   "name": "AdvisorShares Pure US Cannabis ETF",
-  "price": 3.35,
+  "price": 3.39,
   "ye2025_price": 4.72,
   "msos_weight_pct": null,
-  "aum_m": 578.1,
-  "as_of": "2026-12-11",
-  "note": "Close $3.35; NAV $3.33 (Dec 11)",
+  "aum_m": 593.8,
+  "as_of": "2026-12-15",
+  "note": "Close $3.39; NAV $3.41 (Dec 15)",
   "url": "https://advisorshares.com/etfs/msos/",
-  "nav": 3.33
+  "nav": 3.41
  },
  {
   "ticker": "TRLV",
   "name": "Trulieve Cannabis",
-  "price": 9.2,
+  "price": 10.71,
   "ye2025_price": null,
-  "msos_weight_pct": 39.25,
+  "msos_weight_pct": 44.48,
   "aum_m": null,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "note": "NYSE",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null
@@ -26,11 +26,11 @@
  {
   "ticker": "CURLF",
   "name": "Curaleaf Holdings",
-  "price": 6.69,
+  "price": 6.08,
   "ye2025_price": null,
-  "msos_weight_pct": 27.43,
+  "msos_weight_pct": 24.28,
   "aum_m": null,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "note": "OTC",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null
@@ -38,11 +38,11 @@
  {
   "ticker": "GTBIF",
   "name": "Green Thumb Industries",
-  "price": 6.04,
+  "price": 5.82,
   "ye2025_price": null,
-  "msos_weight_pct": 19.81,
+  "msos_weight_pct": 18.57,
   "aum_m": null,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "note": "Held via swap",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null
@@ -50,11 +50,11 @@
  {
   "ticker": "VRNO",
   "name": "Verano Holdings",
-  "price": 4.0,
+  "price": 3.83,
   "ye2025_price": null,
-  "msos_weight_pct": 5.78,
+  "msos_weight_pct": 5.39,
   "aum_m": null,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "note": "Held via swap",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null
@@ -62,11 +62,11 @@
  {
   "ticker": "CRLBF",
   "name": "Cresco Labs",
-  "price": 0.38,
+  "price": 0.36,
   "ye2025_price": null,
-  "msos_weight_pct": 3.1,
+  "msos_weight_pct": 2.85,
   "aum_m": null,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "note": "Held via swap",
   "url": "https://advisorshares.com/etfs/msos/",
   "nav": null

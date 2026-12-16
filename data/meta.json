@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:42:26Z",
+ "updated": "2026-12-16T22:43:23Z",
  "datasets": {
   "bid": {
    "title": "Curaleaf–Aurora bid terms",
@@ -13,7 +13,7 @@
   },
   "catalysts": {
    "title": "State catalysts and priorities",
-   "updated": "2026-12-14T15:45:52Z",
+   "updated": "2026-12-16T22:42:45Z",
    "rows": 22
   },
   "comps": {
@@ -23,8 +23,8 @@
   },
   "deals": {
    "title": "Cannabis M&A transactions",
-   "updated": "2026-12-12T19:16:07Z",
-   "rows": 49
+   "updated": "2026-12-16T22:42:45Z",
+   "rows": 50
   },
   "distress": {
    "title": "Distressed situations",
@@ -43,7 +43,7 @@
   },
   "market": {
    "title": "MSOS fund data and weights",
-   "updated": "2026-12-14T15:45:52Z",
+   "updated": "2026-12-16T22:42:45Z",
    "rows": 6
   },
   "news": {
@@ -68,8 +68,8 @@
   },
   "timeline": {
    "title": "Catalyst calendar",
-   "updated": "2026-12-14T15:45:52Z",
-   "rows": 44
+   "updated": "2026-12-16T22:42:45Z",
+   "rows": 45
   }
  }
 }
