@@ -1,5 +1,13 @@
 [
  {
+  "id": "n158",
+  "date": "2026-12-14",
+  "tag": "M&A",
+  "headline": "Vireo Growth closes Planet 13 all-stock acquisition, adding 37 dispensaries in NV, FL and IL; Planet 13 to delist",
+  "source": "Vireo Growth Form 8-K (SEC)",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001771706/000110465926136974/tm2629831d1_ex99-1.htm"
+ },
+ {
   "id": "n156",
   "date": "2026-12-14",
   "tag": "State",
@@ -190,13 +198,5 @@
   "headline": "Ascend Wellness to sell all Pennsylvania operations and Michigan retail, refocusing on IL, MA, NJ, OH and Maryland retail",
   "source": "Ascend Wellness Holdings release (PR Newswire)",
   "url": "https://www.prnewswire.com/news-releases/ascend-wellness-holdings-sharpens-focus-on-core-markets-with-announcement-of-intent-to-sell-pennsylvania-assets-and-michigan-retail-302958322.html"
- },
- {
-  "id": "n133",
-  "date": "2026-12-04",
-  "tag": "M&A",
-  "headline": "Curaleaf extends hostile Aurora offer to Jan. 25, 2027 with terms unchanged; Organigram deal vote Dec. 23",
-  "source": "Curaleaf release (PR Newswire)",
-  "url": "https://www.prnewswire.com/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-302958253.html"
  }
 ]
