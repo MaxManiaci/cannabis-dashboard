@@ -28,12 +28,12 @@
   "state_name": "Virginia",
   "priority": "High",
   "category": "Market launch",
-  "catalyst": "Adult-use retail sales start Jul 1, 2027. CCA released revised draft regulations Dec 3 (initial retail cap of 163 stores across four regions; capped cultivation tiers plus 15 microbusinesses); the CCA Board is expected to vote on them Dec 16, with rules taking effect in January 2027. Conversion applications for medical processors open by Feb 1, 2027 (stand-alone retail on or after that date at the CCA's discretion) and initial licenses are due by May 1, 2027; 350-store cap; 6% state tax (8% after Jul 2029)",
-  "next_date": "2026-12-16",
-  "date_label": "Dec 16 board vote; Feb 1, 2027 applications",
+  "catalyst": "Adult-use retail sales start Jul 1, 2027. On Dec 16 the CCA Board approved its adult-use regulations: up to 163 initial retail licenses across four regions (vs 350 allowed by statute), up to 33 cultivation licenses in five tiers and 15 microbusinesses; 5 mg THC per edible serving; retail application fee $4,000 and initial license $20,000. Rules expected to be published in January and take effect in February 2027. Applications for existing medical operators, qualifying hemp businesses and certain microbusinesses open by Feb 1, 2027, and initial licenses are due by May 1, 2027; 6% state tax (8% after Jul 2029)",
+  "next_date": "2027-02-01",
+  "date_label": "Feb 1, 2027 applications; Jul 1 sales",
   "ib_angle": "Greenfield build-out: applicants need capital and operating partners; existing vertical medical operators are best placed to convert.",
-  "source": "Foley Hoag alert (Dec 11); Virginia Cannabis Control Authority",
-  "url": "https://foleyhoag.com/news-and-insights/blogs/cannabis-and-the-law/2026/december/virginia-cannabis-control-authority-releases-revised-draft-adult-use-regulations/"
+  "source": "The Marijuana Herald (Dec 16, CCA Board vote); Foley Hoag alert (Dec 11)",
+  "url": "https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-approves-recreational-marijuana-sales-regulations-ahead-of-july-1-launch/"
  },
  {
   "state": "FL",
@@ -160,12 +160,12 @@
   "state_name": "North Carolina",
   "priority": "Watch",
   "category": "Legislation",
-  "catalyst": "Democrats won control of the state House on Nov 3 (Republicans expected to keep the Senate). The governor's advisory council discussed draft recommendations Nov 17 (adult-use for 21+, state-controlled retail run through a contracted vendor, private cultivation and processing licenses, one THC regulator); on Dec 2 Gov. Stein endorsed an ABC-style state-controlled sales model. The council held its final 2026 meeting Dec 15 (outcome not yet published); its report is due by Dec 31 as a 2027 roadmap",
-  "next_date": "2026-12-31",
-  "date_label": "Council report due Dec 31",
+  "catalyst": "Democrats won control of the state House on Nov 3 (Republicans expected to keep the Senate). The governor's advisory council discussed draft recommendations Nov 17 (adult-use for 21+, state-controlled retail run through a contracted vendor, private cultivation and processing licenses, one THC regulator); on Dec 2 Gov. Stein endorsed an ABC-style state-controlled sales model. On Dec 15 the council voted to approve its final report recommending adult-use for 21+ through state-controlled stores, with licensed private cultivation and processing; the General Assembly takes up the issue in 2027",
+  "next_date": null,
+  "date_label": "2027 legislative session",
   "ib_angle": "Large state with no regulated program; a state-run retail model would steer deal value to cultivation and processing licenses. Position ahead of 2027 bills.",
-  "source": "Marijuana Moment (Dec 2, Nov 17); The Marijuana Herald (Nov 4)",
-  "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/"
+  "source": "NC Governor release (Dec 15); Marijuana Moment (Dec 2, Nov 17)",
+  "url": "https://governor.nc.gov/news/press-releases/2026/12/15/governor-stein-reacts-cannabis-council-final-report"
  },
  {
   "state": "HI",

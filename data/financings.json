@@ -398,5 +398,25 @@
   "use_of_proceeds": "Refinance existing debt, fund growth (including possible faster Minnesota capacity additions) and corporate infrastructure",
   "source": "Grown Rogue release (Cision, Dec 7, 2026)",
   "url": "https://www.newswire.ca/news-releases/grown-rogue-announces-debt-refinancing-and-upsize-and-executive-appointment-to-support-growth-832492532.html"
+ },
+ {
+  "id": "f21",
+  "date": "2026-05-20",
+  "date_label": "May 20, 2026",
+  "year": 2026,
+  "issuer": "Innovative Industrial Properties (cannabis REIT)",
+  "instrument": "Secured term loans (four)",
+  "amount_usd_m": 44.9,
+  "rate_text": "6.67% fixed",
+  "rate_pct": 6.67,
+  "rate_type": "Fixed",
+  "maturity_label": "Five-year initial term (MD and NJ loans mature Jun 5, 2031)",
+  "security": "First-priority mortgages / deeds of trust on certain IIP properties, with assignments of leases and rents",
+  "lender_type": "Bank",
+  "lender": "Amalgamated Bank (lender on the MD and NJ loans per 8-K); release names no lender",
+  "issue_terms": "Per 8-K for the MD and NJ loans ($21.96M of the total): monthly principal and interest on a 25-year amortization schedule; prepayment premium 5% in year one declining to 1% in year five, none in the last 90 days; unsecured IIP guaranties",
+  "use_of_proceeds": "Repay unsecured notes maturing at the end of May 2026",
+  "source": "IIP release and Form 8-K (SEC), May 2026",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001677576/000110465926064109/tm2615105d1_ex99-1.htm"
  }
 ]

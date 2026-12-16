@@ -64,12 +64,12 @@
  },
  {
   "id": "t08",
-  "date": "2026-12-31",
-  "date_label": "By Dec 31, 2026",
+  "date": "2026-12-15",
+  "date_label": "Dec 15, 2026",
   "category": "Legislation",
-  "item": "North Carolina advisory council's final report due; draft recommendations (Nov 17) include adult-use with state-controlled retail and private cultivation licenses",
-  "upcoming": true,
-  "url": "https://www.marijuanamoment.net/north-carolina-governors-cannabis-council-weighs-recommendations-for-legally-regulating-thc-including-state-controlled-dispensaries/"
+  "item": "North Carolina advisory council final report (due by Dec 31) approved Dec 15: state-controlled adult-use retail, private cultivation and processing licenses; no change to state law until the legislature acts",
+  "upcoming": false,
+  "url": "https://governor.nc.gov/news/press-releases/2026/12/15/governor-stein-reacts-cannabis-council-final-report"
  },
  {
   "id": "t09",
@@ -346,9 +346,9 @@
   "date": "2026-12-15",
   "date_label": "Dec 15, 2026",
   "category": "Legislation",
-  "item": "North Carolina Advisory Council on Cannabis held its final 2026 meeting on its recommendations (outcome not yet published); Gov. Stein backs an ABC-style state-controlled retail model",
+  "item": "North Carolina Advisory Council on Cannabis votes to approve its final report: adult-use for 21+ sold only through state-controlled stores, licensed private cultivation and processing; legislature takes it up in 2027",
   "upcoming": false,
-  "url": "https://www.marijuanamoment.net/north-carolina-governor-supports-legalizing-marijuana-sales-through-government-run-stores/"
+  "url": "https://governor.nc.gov/news/press-releases/2026/12/15/governor-stein-reacts-cannabis-council-final-report"
  },
  {
   "id": "t41",
@@ -391,9 +391,9 @@
   "date": "2026-12-16",
   "date_label": "Dec 16, 2026",
   "category": "Licensing",
-  "item": "Virginia Cannabis Control Authority Board expected to vote on its revised adult-use regulations (Dec 3 draft: initial 163-store retail cap in four regions); rules to take effect in January 2027",
-  "upcoming": true,
-  "url": "https://foleyhoag.com/news-and-insights/blogs/cannabis-and-the-law/2026/december/virginia-cannabis-control-authority-releases-revised-draft-adult-use-regulations/"
+  "item": "Virginia CCA board approves adult-use regulations: up to 163 initial retail licenses in four regions, 33 cultivation and 15 microbusiness licenses; publication expected Jan 2027, effective Feb 2027",
+  "upcoming": false,
+  "url": "https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-approves-recreational-marijuana-sales-regulations-ahead-of-july-1-launch/"
  },
  {
   "id": "t46",
