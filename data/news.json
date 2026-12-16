@@ -1,5 +1,29 @@
 [
  {
+  "id": "n161",
+  "date": "2026-12-16",
+  "tag": "Capital markets",
+  "headline": "Jushi raises $14.6M in registered direct unit offering at $0.42; CEO Cacioppo buys $10M, lifting stake to ~31%",
+  "source": "Jushi Holdings release (GlobeNewswire)",
+  "url": "https://www.globenewswire.com/news-release/2026/12/16/3423120/0/en/james-cacioppo-acquires-additional-securities-of-jushi-holdings-inc.html"
+ },
+ {
+  "id": "n160",
+  "date": "2026-12-16",
+  "tag": "State",
+  "headline": "Virginia CCA board approves adult-use rules: 163 initial retail licenses by region, sales start July 1, 2027",
+  "source": "The Marijuana Herald",
+  "url": "https://themarijuanaherald.com/2026/12/virginia-cannabis-control-authority-approves-recreational-marijuana-sales-regulations-ahead-of-july-1-launch/"
+ },
+ {
+  "id": "n159",
+  "date": "2026-12-15",
+  "tag": "State",
+  "headline": "North Carolina cannabis council backs adult-use market with state-run stores; Gov. Stein urges legislature to act",
+  "source": "Office of Gov. Josh Stein",
+  "url": "https://governor.nc.gov/news/press-releases/2026/12/15/governor-stein-reacts-cannabis-council-final-report"
+ },
+ {
   "id": "n158",
   "date": "2026-12-14",
   "tag": "M&A",
@@ -174,29 +198,5 @@
   "headline": "Pennsylvania Senate Democrats create Alcohol, Cannabis and Tobacco Committee, chaired by legalization backer Sen. Marty Flynn",
   "source": "Marijuana Moment",
   "url": "https://www.marijuanamoment.net/pennsylvania-senate-creates-new-marijuana-focused-committee-chaired-by-legalization-supporter/"
- },
- {
-  "id": "n141",
-  "date": "2026-12-07",
-  "tag": "M&A",
-  "headline": "Organigram wins German clearance for Aurora deal; boards reaffirm support despite Curaleaf's extended hostile bid",
-  "source": "Organigram release (Business Wire)",
-  "url": "https://www.businesswire.com/news/home/20261207440742/en/Organigram-Global-Receives-Clearance-from-German-Regulatory-Authority-for-Organigrams-Acquisition-of-Aurora-Boards-Unanimously-Recommend-Shareholders-Vote-FOR-the-Transaction"
- },
- {
-  "id": "n131",
-  "date": "2026-12-05",
-  "tag": "Operators",
-  "headline": "Good Day Farm, controlling ~61 of 224 Missouri dispensary licenses, defends structure against antitrust 'cartel' suits",
-  "source": "Marijuana Moment (via Missouri Independent)",
-  "url": "https://www.marijuanamoment.net/company-that-controls-more-than-a-quarter-of-missouri-marijuana-dispensaries-pushes-back-on-cartel-accusations/"
- },
- {
-  "id": "n132",
-  "date": "2026-12-04",
-  "tag": "Restructuring",
-  "headline": "Ascend Wellness to sell all Pennsylvania operations and Michigan retail, refocusing on IL, MA, NJ, OH and Maryland retail",
-  "source": "Ascend Wellness Holdings release (PR Newswire)",
-  "url": "https://www.prnewswire.com/news-releases/ascend-wellness-holdings-sharpens-focus-on-core-markets-with-announcement-of-intent-to-sell-pennsylvania-assets-and-michigan-retail-302958322.html"
  }
 ]
