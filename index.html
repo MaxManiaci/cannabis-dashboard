@@ -13,6 +13,41 @@
 <script src="assets/dash.js"></script>
 </head>
 <body>
+<div id="gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <form class="gate-card" id="gate-form" novalidate>
+    <span class="gate-logo" role="img" aria-label="Sharp Capital Advisors"></span>
+    <h1 class="gate-title" id="gate-title">US Cannabis Investment Banking Dashboard</h1>
+    <p class="gate-sub">Enter the password to continue.</p>
+    <label class="gate-label" for="gate-pw">Password</label>
+    <input class="gate-input" id="gate-pw" type="password" autocomplete="current-password" autofocus>
+    <button class="gate-btn" type="submit">Sign in</button>
+    <p class="gate-err" id="gate-err" role="alert" hidden>Incorrect password. Try again.</p>
+  </form>
+</div>
+<script>
+(() => {
+  const HASH = '532eaabd9574880dbf76b9b8cc00832c20a6ec113d682299550d7a6e0f345e25';
+  const KEY = 'dash-unlocked';
+  const gate = document.getElementById('gate');
+  const open = () => { gate.remove(); document.documentElement.classList.remove('gated'); };
+  try { if (sessionStorage.getItem(KEY) === HASH) { open(); return; } } catch (e) {}
+  document.documentElement.classList.add('gated');
+  const form = document.getElementById('gate-form');
+  const input = document.getElementById('gate-pw');
+  const err = document.getElementById('gate-err');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(input.value));
+    const hex = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+    if (hex === HASH) {
+      try { sessionStorage.setItem(KEY, HASH); } catch (e2) {}
+      open();
+    } else {
+      err.hidden = false; input.value = ''; input.focus();
+    }
+  });
+})();
+</script>
 <main id="dash-root">
 <style>
 .cx { max-width: 1320px; margin-inline: auto; font-family: var(--font-sans); color: var(--color-fg); }
@@ -161,6 +196,19 @@ th[aria-sort="descending"] .cx-sortbtn::after { content: " ↓"; }
   .cx-page { animation: cx-fade var(--ui-dur-slow) var(--ui-ease-out); }
   @keyframes cx-fade { from { opacity: 0; } to { opacity: 1; } }
 }
+html.gated, html.gated body { overflow: hidden; }
+.gate { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 1.5rem; background: #0D1B2A; color: #fff; font-family: var(--font-sans, system-ui, sans-serif); }
+.gate-card { width: min(100%, 23rem); display: flex; flex-direction: column; gap: .75rem; }
+.gate-logo { display: block; width: 15rem; max-width: 100%; height: 5.25rem; margin: 0 auto .75rem; background-color: currentColor; -webkit-mask: url("assets/sharp-capital-logo.svg") center / contain no-repeat; mask: url("assets/sharp-capital-logo.svg") center / contain no-repeat; }
+.gate-title { margin: 0; font-family: var(--font-serif, Georgia, serif); font-weight: 400; font-size: 1.5rem; line-height: 1.2; text-align: center; }
+.gate-sub { margin: 0 0 .5rem; text-align: center; color: rgba(255,255,255,.7); font-size: .9rem; }
+.gate-label { font-size: .8rem; color: rgba(255,255,255,.75); }
+.gate-input { font: inherit; padding: .65rem .75rem; border-radius: 8px; border: 1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.06); color: #fff; }
+.gate-input:focus { outline: 2px solid #fff; outline-offset: 1px; }
+.gate-btn { font: inherit; font-weight: 500; padding: .65rem .75rem; border-radius: 8px; border: 0; background: #fff; color: #0D1B2A; cursor: pointer; }
+.gate-btn:hover { background: #e6ebf1; }
+.gate-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.gate-err { margin: 0; color: #ffb4a8; font-size: .85rem; text-align: center; }
 </style>
 
 <div class="cx" id="cx">
