@@ -28,6 +28,12 @@
 (() => {
   const HASH = '532eaabd9574880dbf76b9b8cc00832c20a6ec113d682299550d7a6e0f345e25';
   const KEY = 'dash-unlocked';
+  document.addEventListener('click', (e) => {
+    if (e.target.closest && e.target.closest('#sign-out')) {
+      try { sessionStorage.removeItem(KEY); } catch (e2) {}
+      location.reload();
+    }
+  });
   const gate = document.getElementById('gate');
   const open = () => { gate.remove(); document.documentElement.classList.remove('gated'); };
   try { if (sessionStorage.getItem(KEY) === HASH) { open(); return; } } catch (e) {}
@@ -208,6 +214,8 @@ html.gated, html.gated body { overflow: hidden; }
 .gate-btn { font: inherit; font-weight: 500; padding: .65rem .75rem; border-radius: 8px; border: 0; background: #fff; color: #0D1B2A; cursor: pointer; }
 .gate-btn:hover { background: #e6ebf1; }
 .gate-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.cx-signout { all: unset; cursor: pointer; margin-left: .75rem; color: var(--color-fg); text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+.cx-signout:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; border-radius: 2px; }
 .gate-err { margin: 0; color: #ffb4a8; font-size: .85rem; text-align: center; }
 </style>
 
@@ -537,7 +545,7 @@ html.gated, html.gated body { overflow: hidden; }
       </div>
     </div>
   </section>
-  <footer class="cx-foot">For information only; not investment advice. Figures come from the linked public filings, releases and reports and can change as they are revised. Headlines refresh hourly, roughly 6am–10pm ET; deals, financings, prices and other figures refresh once a day, by about 6am ET.</footer>
+  <footer class="cx-foot">For information only; not investment advice. Figures come from the linked public filings, releases and reports and can change as they are revised. Headlines refresh hourly, roughly 6am–10pm ET; deals, financings, prices and other figures refresh once a day, by about 6am ET. <button type="button" class="cx-signout" id="sign-out">Sign out</button></footer>
 </div>
 
 <script>
