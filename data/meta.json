@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T16:34:05Z",
+ "updated": "2026-12-18T16:34:51Z",
  "datasets": {
   "bid": {
    "title": "Curaleaf–Aurora bid terms",
-   "updated": "2026-12-12T19:08:46Z",
+   "updated": "2026-12-18T16:34:12Z",
    "rows": 1
   },
   "capmkts": {
@@ -38,7 +38,7 @@
   },
   "kpis": {
    "title": "Sales outlook and rescheduling status",
-   "updated": "2026-12-11T16:49:24Z",
+   "updated": "2026-12-18T16:34:12Z",
    "rows": 2
   },
   "market": {
@@ -52,7 +52,7 @@
    "rows": 25
   },
   "otherdeals": {
-   "updated": "2026-12-18T01:03:38Z",
+   "updated": "2026-12-18T16:34:12Z",
    "title": "Other transactions (equity raises, ESOPs, JVs)",
    "rows": 7
   },
