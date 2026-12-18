@@ -94,5 +94,21 @@
   "status": "Closed",
   "source": "LEEF Brands releases (GlobeNewswire, May 6 and Jul 27, 2026)",
   "url": "https://www.bnnbloomberg.ca/press-releases/2026/07/27/leef-brands-announces-us52-million-preferred-financing-to-purchase-processing-facility/"
+ },
+ {
+  "id": "o07",
+  "date": "2026-12-16",
+  "date_label": "Dec 16, 2026",
+  "year": 2026,
+  "category": "Equity raise",
+  "company": "Jushi Holdings",
+  "counterparty": "Certain investors, including CEO Jim Cacioppo (23,809,524 units)",
+  "description": "Registered direct offering of 34,642,858 units at US$0.42 per unit for gross proceeds of about US$14.6M; each unit is one common share plus one-half warrant exercisable at US$0.65 for five years (up to about US$11.3M more if exercised for cash). Sold directly by the company with no placement agent; proceeds for general corporate purposes.",
+  "amount_usd_m": 14.6,
+  "state": "PA",
+  "states": "CA,IL,MA,NV,NJ,OH,PA,VA",
+  "status": "Pending — closing expected on or about Dec 16, 2026; completion not yet announced",
+  "source": "Jushi Holdings release and prospectus supplement (SEC Form 8-K and 424B5, Dec 16, 2026)",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001909747/000162828026079746/exhibit991-pressreleasedat.htm"
  }
 ]
