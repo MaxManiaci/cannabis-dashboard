@@ -127,12 +127,12 @@
  },
  {
   "id": "t16",
-  "date": null,
-  "date_label": "Date TBD",
+  "date": "2026-12-18",
+  "date_label": "Dec 18, 2026",
   "category": "Federal",
-  "item": "DEA judge issues a recommended decision on full rescheduling to the DEA Administrator after GAO-report briefing closes (stay lifts automatically then)",
-  "upcoming": true,
-  "url": "https://www.marijuanamoment.net/dea-judge-denies-marijuana-rescheduling-opponents-request-to-reopen-hearing-for-more-testimony-but-allows-new-briefs/"
+  "item": "DEA Chief ALJ Derek Julius issues his recommended decision: keep non-medical marijuana in Schedule I, rejecting the proposed move to Schedule III; state-licensed medical stays in Schedule III; final call rests with DEA Administrator Terrance Cole",
+  "upcoming": false,
+  "url": "https://whtc.com/2026/12/18/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification/"
  },
  {
   "id": "t17",
@@ -403,5 +403,23 @@
   "item": "Vireo Growth completes its all-stock acquisition of Planet 13 (Florida, Nevada and Illinois dispensaries); Planet 13 delisted from the CSE",
   "upcoming": false,
   "url": "https://www.sec.gov/Archives/edgar/data/0001813452/000143774926039736/plnh20261212_8k.htm"
+ },
+ {
+  "id": "t47",
+  "date": "2026-12-17",
+  "date_label": "Dec 17, 2026",
+  "category": "Federal",
+  "item": "Full D.C. Circuit denies four medical operators' request for en banc reconsideration of its Dec 8 stay denial; DEA dealing rule stays in effect while the merits case proceeds",
+  "upcoming": false,
+  "url": "https://www.marijuanamoment.net/full-federal-appeals-court-rejects-medical-marijuana-companies-emergency-bid-to-halt-dea-supply-chain-restrictions/"
+ },
+ {
+  "id": "t48",
+  "date": null,
+  "date_label": "Date TBD",
+  "category": "Federal",
+  "item": "DEA Administrator's final decision on full (adult-use) rescheduling after the judge's Dec 18 recommendation to keep Schedule I; parties may file exceptions first",
+  "upcoming": true,
+  "url": "https://www.cannabisequipmentnews.com/news/article/22980418/cannabis-industry-reacts-after-dea-judge-rejects-nonmedical-rescheduling"
  }
 ]
