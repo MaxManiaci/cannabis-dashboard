@@ -1,5 +1,45 @@
 [
  {
+  "id": "n170",
+  "date": "2026-12-18",
+  "tag": "Federal",
+  "headline": "DEA Chief ALJ Derek Julius recommends non-medical marijuana stay in Schedule I; Administrator Cole makes final call",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/"
+ },
+ {
+  "id": "n171",
+  "date": "2026-12-18",
+  "tag": "Federal",
+  "headline": "IRS Notice 2027-6 lifts 280E for qualifying medical marijuana businesses for all of 2026, but not prior years",
+  "source": "Internal Revenue Service (Notice 2027-6)",
+  "url": "https://www.irs.gov/pub/irs-drop/n-27-06.pdf"
+ },
+ {
+  "id": "n172",
+  "date": "2026-12-18",
+  "tag": "Capital markets",
+  "headline": "MSOS and cannabis names pare losses on report Trump will urge DEA chief to reschedule despite judge's recommendation",
+  "source": "Newsquawk",
+  "url": "https://www.newsquawk.com/headlines/marijuana-names-msos-pare-losses-on-reports-us-president-trump-plans-to-urge-the-dea-chief-to-reschedule-marijuana-despite-a-judges-recommendation-according-to-a-senior-adviser"
+ },
+ {
+  "id": "n173",
+  "date": "2026-12-18",
+  "tag": "Federal",
+  "headline": "White House calls Trump's cannabis position 'abundantly clear,' citing his rescheduling order, after DEA judge's ruling",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/trumps-position-on-cannabis-is-abundantly-clear-white-house-says-as-dea-judge-recommends-keeping-non-medical-marijuana-in-schedule-i"
+ },
+ {
+  "id": "n174",
+  "date": "2026-12-18",
+  "tag": "Federal",
+  "headline": "U.S. Cannabis Roundtable and ATACH criticize judge's Schedule I recommendation, urge DEA to move all cannabis to Schedule III",
+  "source": "Cannabis Business Times",
+  "url": "https://www.cannabisbusinesstimes.com/cannabis-rescheduling/news/16582449/dea-judge-recommends-keeping-cannabis-in-schedule-i-defying-trump-order"
+ },
+ {
   "id": "n167",
   "date": "2026-12-16",
   "tag": "State",
@@ -152,51 +192,11 @@
   "url": "https://themarijuanaherald.com/2026/12/marijuana-companies-file-emergency-petition-seeking-full-federal-appeals-court-review-of-dea-supply-chain-restrictions/"
  },
  {
-  "id": "n157",
-  "date": "2026-12-10",
-  "tag": "State",
-  "headline": "Oklahoma OMMA recalls pre-rolls from GD Cannabis Processing after randomized retests find excess pesticides",
-  "source": "Oklahoma Medical Marijuana Authority",
-  "url": "https://oklahoma.gov/omma/about/news/2026/recall-issued-for-pre-rolls-processed-by-gd-cannabis-processing-llc-paaa-pqg6-pqlj.html"
- },
- {
-  "id": "n146",
-  "date": "2026-12-10",
-  "tag": "State",
-  "headline": "NY Gov. Hochul proposes halving adult-use cultivation license fees in 43-item cannabis fee and fine reset",
-  "source": "MJBizDaily",
-  "url": "https://mjbizdaily.com/news/new-york-governor-proposes-cutting-cannabis-cultivation-license-fees-in-half/619554/"
- },
- {
-  "id": "n148",
-  "date": "2026-12-10",
-  "tag": "State",
-  "headline": "Massachusetts CCC releases 157-page draft rule overhaul allowing discounts, loyalty programs and seed sales; final vote eyed March",
-  "source": "The Marijuana Herald",
-  "url": "https://themarijuanaherald.com/2026/12/massachusetts-releases-157-page-marijuana-regulatory-overhaul-allowing-discounts-loyalty-programs-and-seed-sales/"
- },
- {
-  "id": "n149",
-  "date": "2026-12-10",
-  "tag": "State",
-  "headline": "Michigan Court of Appeals rules cannabis grow sites are agricultural property, opening potential local tax relief",
-  "source": "MJBizDaily",
-  "url": "https://mjbizdaily.com/news/michigan-marijuana-growers-could-see-property-tax-relief-after-court-ruling/619571/"
- },
- {
   "id": "n142",
   "date": "2026-12-10",
   "tag": "Federal",
   "headline": "FinCEN replaces 2014 marijuana banking guidance; pledges no enforcement against banks serving DEA-registered medical operators",
   "source": "FinCEN (U.S. Treasury)",
   "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses"
- },
- {
-  "id": "n143",
-  "date": "2026-12-10",
-  "tag": "M&A",
-  "headline": "Curaleaf buys $60M option for up to 100% of Treevana Remedy, one of six Georgia medical production licensees",
-  "source": "Curaleaf release (PR Newswire)",
-  "url": "https://www.prnewswire.com/news-releases/curaleaf-acquires-option-to-purchase-treevana-remedys-medical-cannabis-license-in-georgia-302963775.html"
  }
 ]
