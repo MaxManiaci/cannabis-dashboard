@@ -1,5 +1,29 @@
 [
  {
+  "id": "n167",
+  "date": "2026-12-16",
+  "tag": "State",
+  "headline": "New York CCB approves 58 adult-use licenses, including 21 cultivators and 8 dispensaries; statewide total reaches 2,409",
+  "source": "New York Office of Cannabis Management",
+  "url": "https://cannabis.ny.gov/news/new-york-cannabis-control-board-approves-58-new-adult-use-licenses-bringing-statewide-cannabis"
+ },
+ {
+  "id": "n168",
+  "date": "2026-12-16",
+  "tag": "Federal",
+  "headline": "Medical operators reply to DOJ, pressing D.C. Circuit to expedite DEA supply-chain suit; propose January 8 opening brief",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/"
+ },
+ {
+  "id": "n169",
+  "date": "2026-12-16",
+  "tag": "State",
+  "headline": "South Carolina GOP Sen. Tom Davis prefiles medical cannabis bill with 15 cultivation and 30 processing licenses",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/south-carolina-gop-senator-files-medical-marijuana-bill-for-2027-citing-state-officials-inaction-following-federal-rescheduling/"
+ },
+ {
   "id": "n161",
   "date": "2026-12-16",
   "tag": "Capital markets",
@@ -144,14 +168,6 @@
   "url": "https://mjbizdaily.com/news/new-york-governor-proposes-cutting-cannabis-cultivation-license-fees-in-half/619554/"
  },
  {
-  "id": "n147",
-  "date": "2026-12-10",
-  "tag": "State",
-  "headline": "New Jersey Senate Judiciary advances S5076 overhaul: B2B sampling, 30-day supplier credit cap, longer product shelf life",
-  "source": "The Marijuana Herald",
-  "url": "https://themarijuanaherald.com/2026/12/new-jersey-senate-committee-approves-marijuana-industry-overhaul-including-trade-credit-system-and-product-sampling/"
- },
- {
   "id": "n148",
   "date": "2026-12-10",
   "tag": "State",
@@ -182,21 +198,5 @@
   "headline": "Curaleaf buys $60M option for up to 100% of Treevana Remedy, one of six Georgia medical production licensees",
   "source": "Curaleaf release (PR Newswire)",
   "url": "https://www.prnewswire.com/news-releases/curaleaf-acquires-option-to-purchase-treevana-remedys-medical-cannabis-license-in-georgia-302963775.html"
- },
- {
-  "id": "n144",
-  "date": "2026-12-10",
-  "tag": "State",
-  "headline": "Iowa Gov.-elect Rob Sand plans adult-use legalization bill, saying GOP-led legislature has the votes",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/iowa-legislature-has-enough-support-to-pass-a-marijuana-legalization-bill-new-governor-says/"
- },
- {
-  "id": "n140",
-  "date": "2026-12-10",
-  "tag": "M&A",
-  "headline": "Planet 13 stockholders approve Vireo Growth merger with ~98% support; closing awaits NV, FL and IL regulatory approvals",
-  "source": "Planet 13 Holdings Form 8-K (SEC)",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001813452/000143774926039398/plnh20261209_8k.htm"
  }
 ]
