@@ -1,5 +1,53 @@
 [
  {
+  "id": "n175",
+  "date": "2026-12-22",
+  "tag": "State",
+  "headline": "Ohio cannabis sales hit record $1.26B through November, up ~16% YoY; adult-use about 87% of total",
+  "source": "MJBizDaily",
+  "url": "https://mjbizdaily.com/news/ohio-adult-use-cannabis-sales-top-1-billion-in-2026/619793/"
+ },
+ {
+  "id": "n176",
+  "date": "2026-12-22",
+  "tag": "State",
+  "headline": "Nebraska Gov. Pillen approves medical cannabis rules: minimum $31K annual fees, 12 dispensaries initially, effective Dec. 26",
+  "source": "MJBizDaily",
+  "url": "https://mjbizdaily.com/news/nebraska-governor-approves-minimum-of-31k-in-annual-mmj-fees/619806/"
+ },
+ {
+  "id": "n177",
+  "date": "2026-12-21",
+  "tag": "Operators",
+  "headline": "Several Mississippi medical operators shut down amid confusion over DEA registration and timely-applicant supply-chain rules",
+  "source": "MJBizDaily",
+  "url": "https://mjbizdaily.com/news/mississippi-cannabis-operators-are-closing-over-dea-marijuana-registration-confusion/619771/"
+ },
+ {
+  "id": "n178",
+  "date": "2026-12-18",
+  "tag": "Federal",
+  "headline": "D.C. Circuit fast-tracks medical operators' DEA supply-chain suit a day after denying emergency stay; opening briefs Jan. 15",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/federal-appeals-court-agrees-to-fast-track-medical-marijuana-companies-lawsuit-over-dea-supply-chain-restrictions/"
+ },
+ {
+  "id": "n179",
+  "date": "2026-12-18",
+  "tag": "Federal",
+  "headline": "CMS posts plan to cover state-licensed medical marijuana in Medicare LEAD model from June 2027, then pulls the language",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/trump-administration-expands-medicare-hemp-program-to-include-state-licensed-medical-marijuana-products/"
+ },
+ {
+  "id": "n180",
+  "date": "2026-12-18",
+  "tag": "State",
+  "headline": "Indiana Gov. Braun says he would sign a medical cannabis bill; competing dispensary and pharmacy models planned for 2027",
+  "source": "Marijuana Moment",
+  "url": "https://www.marijuanamoment.net/indiana-gop-governor-pledges-to-sign-medical-marijuana-bill-as-democratic-senator-pitches-plan-not-managed-through-the-pharmaceutical-industry/"
+ },
+ {
   "id": "n170",
   "date": "2026-12-18",
   "tag": "Federal",
@@ -38,6 +86,14 @@
   "headline": "U.S. Cannabis Roundtable and ATACH criticize judge's Schedule I recommendation, urge DEA to move all cannabis to Schedule III",
   "source": "Cannabis Business Times",
   "url": "https://www.cannabisbusinesstimes.com/cannabis-rescheduling/news/16582449/dea-judge-recommends-keeping-cannabis-in-schedule-i-defying-trump-order"
+ },
+ {
+  "id": "n181",
+  "date": "2026-12-17",
+  "tag": "State",
+  "headline": "New Jersey Gov. Sherrill signs S-5076 revising CRC appointments, sales and employment rules, and creating a credit compliance system",
+  "source": "Office of Gov. Mikie Sherrill (New Jersey)",
+  "url": "https://www.nj.gov/governor/news/2026/20261217b.shtml"
  },
  {
   "id": "n167",
@@ -136,67 +192,11 @@
   "url": "https://www.marijuanamoment.net/states-earned-3-6-billion-in-marijuana-taxes-over-the-last-year-new-federal-data-shows/"
  },
  {
-  "id": "n151",
-  "date": "2026-12-14",
-  "tag": "Operators",
-  "headline": "LEEF Brands completes Arvin, California processing facility purchase, plans to farm full 180 permitted acres in 2027",
-  "source": "LEEF Brands release (GlobeNewswire)",
-  "url": "https://www.globenewswire.com/news-release/2026/12/14/3420683/0/en/leef-brands-completes-processing-facility-acquisition-positioning-the-company-for-expanded-cultivation-and-improved-operating-economics.html"
- },
- {
   "id": "n164",
   "date": "2026-12-14",
   "tag": "State",
   "headline": "Nebraska AG approves amended medical cannabis rules setting license fees of $10K–$28.5K; applications to reopen early 2027",
   "source": "WOWT (Omaha)",
   "url": "https://www.wowt.com/2026/12/15/nebraska-ag-signs-off-amendments-medical-cannabis-regulations/?outputType=amp"
- },
- {
-  "id": "n155",
-  "date": "2026-12-13",
-  "tag": "Federal",
-  "headline": "California Gov. Newsom says he would push national marijuana legalization if elected president",
-  "source": "Marijuana Moment",
-  "url": "https://www.marijuanamoment.net/newsom-pledges-to-legalize-marijuana-nationally-if-elected-president-crediting-snoop-dogg-with-normalizing-cannabis-culture/"
- },
- {
-  "id": "n154",
-  "date": "2026-12-13",
-  "tag": "State",
-  "headline": "Virginia opens social equity verification portal; microbusiness applications open Feb. 1, licenses from May 1",
-  "source": "Marijuana Moment (via Virginia Mercury)",
-  "url": "https://www.marijuanamoment.net/virginia-launches-screening-portal-for-marijuana-social-equity-business-licenses/"
- },
- {
-  "id": "n153",
-  "date": "2026-12-12",
-  "tag": "State",
-  "headline": "New Jersey CRC doubles social equity excise fee to $5 per ounce, far below the ~$60 cap",
-  "source": "Marijuana Moment (via New Jersey Monitor)",
-  "url": "https://www.marijuanamoment.net/new-jersey-regulators-double-marijuana-equity-tax-but-stop-short-of-maximum-rate/"
- },
- {
-  "id": "n152",
-  "date": "2026-12-11",
-  "tag": "State",
-  "headline": "Massachusetts CCC issues municipal guidance letting towns authorize consumption lounges and events before state licensing opens",
-  "source": "The Marijuana Herald",
-  "url": "https://themarijuanaherald.com/2026/12/massachusetts-releases-guidance-for-cities-and-towns-to-authorize-marijuana-lounges-and-consumption-events/"
- },
- {
-  "id": "n150",
-  "date": "2026-12-11",
-  "tag": "Federal",
-  "headline": "Four medical operators seek full D.C. Circuit rehearing to block DEA supply-chain restrictions; Utah, ND, WV back them",
-  "source": "The Marijuana Herald",
-  "url": "https://themarijuanaherald.com/2026/12/marijuana-companies-file-emergency-petition-seeking-full-federal-appeals-court-review-of-dea-supply-chain-restrictions/"
- },
- {
-  "id": "n142",
-  "date": "2026-12-10",
-  "tag": "Federal",
-  "headline": "FinCEN replaces 2014 marijuana banking guidance; pledges no enforcement against banks serving DEA-registered medical operators",
-  "source": "FinCEN (U.S. Treasury)",
-  "url": "https://www.fincen.gov/news/news-releases/fincen-issues-guidance-statement-enforcement-policy-concerning-bsa-obligations-financial-institutions-serving-marijuana-related-businesses"
  }
 ]
