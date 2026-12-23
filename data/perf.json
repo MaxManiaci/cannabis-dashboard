@@ -8521,5 +8521,14 @@
   "kind": "Index",
   "slot": null,
   "close": 7349.16
+ },
+ {
+  "date": "2026-12-22",
+  "ticker": "^GSPC",
+  "name": "S&P 500 Index",
+  "label": "S&P 500",
+  "kind": "Index",
+  "slot": null,
+  "close": 7318.07
  }
 ]
