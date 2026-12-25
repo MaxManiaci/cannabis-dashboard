@@ -8665,5 +8665,32 @@
   "kind": "Index",
   "slot": null,
   "close": 7378.44
+ },
+ {
+  "date": "2026-12-23",
+  "ticker": "TRLV",
+  "name": "Trulieve Cannabis",
+  "label": "Trulieve",
+  "kind": "Company",
+  "slot": 0,
+  "close": 7.95
+ },
+ {
+  "date": "2026-12-23",
+  "ticker": "MSOS",
+  "name": "AdvisorShares Pure US Cannabis ETF",
+  "label": "MSOS",
+  "kind": "ETF",
+  "slot": null,
+  "close": 2.24
+ },
+ {
+  "date": "2026-12-24",
+  "ticker": "^GSPC",
+  "name": "S&P 500 Index",
+  "label": "S&P 500",
+  "kind": "Index",
+  "slot": null,
+  "close": 7430.93
  }
 ]
